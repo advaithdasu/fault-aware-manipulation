@@ -1,0 +1,212 @@
+{
+ "datasets": [
+  {
+   "dataset": "lerobot/aloha_sim_insertion_human",
+   "revision": "v3.0",
+   "license": "mit",
+   "kind": "sim",
+   "fps": 50.0,
+   "episodes": 50,
+   "video_decoded": true,
+   "time_modes": {
+    "nominal": 50
+   },
+   "verdict_share": {
+    "clean": 0.88,
+    "trim": 0.02,
+    "check": 0.06,
+    "problem": 0.04
+   },
+   "lag_mode": "absolute",
+   "lag_pairs": 14,
+   "lag_median_ticks": 2.0287635,
+   "top_findings": [
+    {
+     "finding": "frozen/frozen_ms",
+     "share": 0.1
+    }
+   ],
+   "scan_seconds": 4.56
+  },
+  {
+   "dataset": "lerobot/xarm_lift_medium",
+   "revision": "v3.0",
+   "license": "mit",
+   "kind": "sim",
+   "fps": 15.0,
+   "episodes": 800,
+   "video_decoded": true,
+   "time_modes": {
+    "nominal": 800
+   },
+   "verdict_share": {
+    "clean": 0.696,
+    "trim": 0.0,
+    "check": 0.054,
+    "problem": 0.25
+   },
+   "lag_mode": "delta",
+   "lag_pairs": 4,
+   "lag_median_ticks": 0.967909,
+   "top_findings": [
+    {
+     "finding": "jumps/jump_pct_range",
+     "share": 0.304
+    }
+   ],
+   "scan_seconds": 1.97
+  },
+  {
+   "dataset": "lerobot/svla_so101_pickplace",
+   "revision": "v3.0",
+   "license": "apache-2.0",
+   "kind": "real",
+   "fps": 30.0,
+   "episodes": 50,
+   "video_decoded": true,
+   "time_modes": {
+    "nominal": 50
+   },
+   "verdict_share": {
+    "clean": 0.04,
+    "trim": 0.7,
+    "check": 0.24,
+    "problem": 0.02
+   },
+   "lag_mode": "absolute",
+   "lag_pairs": 6,
+   "lag_median_ticks": 3.6179935,
+   "top_findings": [
+    {
+     "finding": "idle/idle_total_pct",
+     "share": 0.16
+    },
+    {
+     "finding": "jumps/jump_pct_range",
+     "share": 0.1
+    },
+    {
+     "finding": "lag/lag_range_ticks",
+     "share": 0.02
+    },
+    {
+     "finding": "frozen/frozen_ms",
+     "share": 0.02
+    }
+   ],
+   "scan_seconds": 4.02
+  },
+  {
+   "dataset": "lerobot/droid_100",
+   "revision": "v3.0",
+   "license": "mit",
+   "kind": "real",
+   "fps": 15.0,
+   "episodes": 100,
+   "video_decoded": true,
+   "time_modes": {
+    "nominal": 100
+   },
+   "verdict_share": {
+    "clean": 0.03,
+    "trim": 0.05,
+    "check": 0.53,
+    "problem": 0.39
+   },
+   "lag_mode": "delta",
+   "lag_pairs": 6,
+   "lag_median_ticks": 2.6554985,
+   "top_findings": [
+    {
+     "finding": "jumps/angle_wrap",
+     "share": 0.84
+    },
+    {
+     "finding": "frozen/frozen_ms",
+     "share": 0.36
+    },
+    {
+     "finding": "lag/lag_range_ticks",
+     "share": 0.22
+    },
+    {
+     "finding": "lag/lag_vs_dataset_ticks",
+     "share": 0.03
+    },
+    {
+     "finding": "lag/lag_ms",
+     "share": 0.02
+    },
+    {
+     "finding": "idle/idle_total_pct",
+     "share": 0.02
+    }
+   ],
+   "scan_seconds": 8.3
+  },
+  {
+   "dataset": "lerobot/koch_pick_place_5_lego",
+   "revision": "v3.0",
+   "license": "apache-2.0",
+   "kind": "real",
+   "fps": 30.0,
+   "episodes": 50,
+   "video_decoded": false,
+   "time_modes": {
+    "nominal": 50
+   },
+   "verdict_share": {
+    "clean": 0.1,
+    "trim": 0.8,
+    "check": 0.04,
+    "problem": 0.06
+   },
+   "lag_mode": "absolute",
+   "lag_pairs": 6,
+   "lag_median_ticks": 3.325394,
+   "top_findings": [
+    {
+     "finding": "frozen/frozen_ms",
+     "share": 0.06
+    },
+    {
+     "finding": "lag/lag_vs_dataset_ticks",
+     "share": 0.04
+    }
+   ],
+   "scan_seconds": 0.99
+  },
+  {
+   "dataset": "lerobot/aloha_static_coffee",
+   "revision": "v3.0",
+   "license": "mit",
+   "kind": "real",
+   "fps": 50.0,
+   "episodes": 50,
+   "video_decoded": false,
+   "time_modes": {
+    "nominal": 50
+   },
+   "verdict_share": {
+    "clean": 0.48,
+    "trim": 0.0,
+    "check": 0.44,
+    "problem": 0.08
+   },
+   "lag_mode": "absolute",
+   "lag_pairs": 14,
+   "lag_median_ticks": 3.7650075000000003,
+   "top_findings": [
+    {
+     "finding": "lag/lag_range_ticks",
+     "share": 0.32
+    },
+    {
+     "finding": "frozen/frozen_ms",
+     "share": 0.3
+    }
+   ],
+   "scan_seconds": 1.46
+  }
+ ]
+}

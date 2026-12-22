@@ -1,0 +1,8 @@
+# Dev only: pull as soon as the policy is half sure, with more tries.
+threshold: 0.5
+ticks: 15
+lift: 0.02
+max_rise: 0.003
+cooldown: 10
+tries: 5
+last_start: 149

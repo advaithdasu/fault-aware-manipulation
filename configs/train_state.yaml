@@ -1,0 +1,12 @@
+# Tier 1 policy. Fixed for every grid cell; no per-cell tuning.
+history: 2
+horizon: 8
+hidden: 512
+layers: 3
+dropout: 0.1
+epochs: 80
+batch_size: 256
+lr: 0.001
+weight_decay: 0.0001
+execution: ensemble   # temporal ensembling over the action chunk (ACT style); "first" replans every step
+ensemble_m: 0.01

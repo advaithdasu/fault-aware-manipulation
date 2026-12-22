@@ -1,0 +1,29 @@
+{
+ "root": "data/clean_vision",
+ "fps": 20.0,
+ "episodes_meta": 300,
+ "frames_meta": 149525,
+ "lerobot_len": 149525,
+ "lerobot_episodes": 300,
+ "row_count_mismatches": [],
+ "video_episodes_checked": 30,
+ "video_mismatches": [],
+ "sample_keys": [
+  "action",
+  "capture_time.front",
+  "capture_time.state",
+  "capture_time.wrist",
+  "episode_index",
+  "frame_index",
+  "index",
+  "observation.environment_state",
+  "observation.images.front",
+  "observation.images.wrist",
+  "observation.state",
+  "sim_time",
+  "task",
+  "task_index",
+  "timestamp"
+ ],
+ "ok": true
+}

@@ -1,0 +1,18 @@
+# Scripted stacking expert (study/expert.py). Distances in meters, angles in radians.
+# cube_size and the scales are read from the env config when available; these are fallbacks.
+order: [[1, 0], [2, 1]]   # pick cube 1 onto cube 0, then cube 2 onto cube 1
+cube_size: 0.0468
+hover: 0.08
+grasp_dz: 0.0
+place_clearance: 0.004
+max_step: 0.012           # per policy tick
+max_rot_step: 0.08
+gain: 1.0
+pos_tol: 0.006
+pos_tol_coarse: 0.02
+rot_tol: 0.05
+grip_ticks: 8
+phase_timeout: 60
+pos_scale: 0.5            # IK-Rel action scale in the env
+rot_scale: 0.5
+action_clip: 1.0

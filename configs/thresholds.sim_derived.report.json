@@ -1,0 +1,54 @@
+{
+ "D1": {
+  "status": "calibrated",
+  "first_harmful_level": 1.0,
+  "threshold": -0.304177,
+  "recall_at_harmful": 1.0,
+  "control_fpr": 0.0,
+  "recall_by_level": {
+   "1": 1.0,
+   "2": 1.0,
+   "3": 1.0,
+   "4": 1.0,
+   "8": 1.0
+  },
+  "value": 0.804,
+  "setting": "lag.min_ticks"
+ },
+ "D2": {
+  "status": "calibrated",
+  "first_harmful_level": 0.01,
+  "threshold": 0.912409,
+  "recall_at_harmful": 1.0,
+  "control_fpr": 0.0,
+  "recall_by_level": {
+   "0.0025": 0.044444444444444446,
+   "0.005": 0.16,
+   "0.01": 1.0,
+   "0.02": 1.0,
+   "0.05": 1.0,
+   "0.2": 1.0
+  },
+  "value": 0.9124,
+  "setting": "timing.severity.dropped_pct.warn"
+ },
+ "D3": {
+  "status": "no level met the damage criterion; defaults kept"
+ },
+ "D4": {
+  "status": "calibrated",
+  "first_harmful_level": 1.0,
+  "threshold": 81.989536,
+  "recall_at_harmful": 1.0,
+  "control_fpr": 0.0,
+  "recall_by_level": {
+   "0.25": 0.0,
+   "0.5": 0.0,
+   "1": 1.0,
+   "1.5": 1.0,
+   "2": 1.0
+  },
+  "value": 81.9895,
+  "setting": "sync.severity.spread_ms.warn"
+ }
+}

@@ -1,0 +1,12 @@
+# Fault-aware training: each episode draws one fault from these ranges, or none.
+# The ranges stop at the third eval level, so the top level is never trained on.
+base: train.yaml
+faults:
+  clean_frac: 0.3
+  ranges:
+    act_lag: [0, 4]
+    act_drop: [0.0, 0.75]
+    ft_offset: [0.0, 3.0]
+    ft_stale: [0.0, 0.75]
+    pose_lag: [0, 4]
+    fixture_offset: [0.0, 6.0]

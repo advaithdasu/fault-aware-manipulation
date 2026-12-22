@@ -1,0 +1,146 @@
+{
+ "ckpt": "runs/cell/fixture20_s1/ckpt_100.pt",
+ "task": "peg",
+ "num_envs": 1024,
+ "eval_seed": 777,
+ "stochastic": false,
+ "home": true,
+ "episode_s": null,
+ "search": null,
+ "train_faults": {
+  "clean_frac": 0.3,
+  "ranges": {
+   "fixture_offset": [
+    0.0,
+    6.0
+   ]
+  }
+ },
+ "settings": {
+  "clean": {
+   "fault": null,
+   "level": 0.0,
+   "faults": {},
+   "n": 1024,
+   "success": 0.974609375,
+   "ticks_to_insert": 41.833667334669336,
+   "peak_force_mean": 10.392168998718262,
+   "peak_force_p95": 15.021371841430664,
+   "declared@0.5": 0.982421875,
+   "precision@0.5": 0.8588469184890656,
+   "false_done@0.5": 0.138671875,
+   "declared@0.7": 0.9736328125,
+   "precision@0.7": 0.9598796389167502,
+   "false_done@0.7": 0.0390625,
+   "declared@0.9": 0.9501953125,
+   "precision@0.9": 0.9907502569373073,
+   "false_done@0.9": 0.0087890625
+  },
+  "fixture_offset_2": {
+   "fault": "fixture_offset",
+   "level": 2.0,
+   "faults": {
+    "fixture_offset": 2.0
+   },
+   "n": 1024,
+   "success": 0.9384765625,
+   "ticks_to_insert": 45.74193548387097,
+   "peak_force_mean": 10.319616317749023,
+   "peak_force_p95": 15.130446434020996,
+   "declared@0.5": 0.9541015625,
+   "precision@0.5": 0.8065506653019447,
+   "false_done@0.5": 0.1845703125,
+   "declared@0.7": 0.943359375,
+   "precision@0.7": 0.9389233954451346,
+   "false_done@0.7": 0.0576171875,
+   "declared@0.9": 0.919921875,
+   "precision@0.9": 0.9777070063694268,
+   "false_done@0.9": 0.0205078125
+  },
+  "fixture_offset_4": {
+   "fault": "fixture_offset",
+   "level": 4.0,
+   "faults": {
+    "fixture_offset": 4.0
+   },
+   "n": 1024,
+   "success": 0.759765625,
+   "ticks_to_insert": 57.869062901155324,
+   "peak_force_mean": 10.296875,
+   "peak_force_p95": 15.089308738708496,
+   "declared@0.5": 0.8291015625,
+   "precision@0.5": 0.6866902237926973,
+   "false_done@0.5": 0.259765625,
+   "declared@0.7": 0.80078125,
+   "precision@0.7": 0.8292682926829268,
+   "false_done@0.7": 0.13671875,
+   "declared@0.9": 0.736328125,
+   "precision@0.9": 0.9270557029177718,
+   "false_done@0.9": 0.0537109375
+  },
+  "fixture_offset_6": {
+   "fault": "fixture_offset",
+   "level": 6.0,
+   "faults": {
+    "fixture_offset": 6.0
+   },
+   "n": 1024,
+   "success": 0.4404296875,
+   "ticks_to_insert": 70.58515283842794,
+   "peak_force_mean": 10.236091613769531,
+   "peak_force_p95": 14.773421287536621,
+   "declared@0.5": 0.6259765625,
+   "precision@0.5": 0.47581903276131043,
+   "false_done@0.5": 0.328125,
+   "declared@0.7": 0.5703125,
+   "precision@0.7": 0.6523972602739726,
+   "false_done@0.7": 0.1982421875,
+   "declared@0.9": 0.4580078125,
+   "precision@0.9": 0.835820895522388,
+   "false_done@0.9": 0.0751953125
+  },
+  "fixture_offset_8": {
+   "fault": "fixture_offset",
+   "level": 8.0,
+   "faults": {
+    "fixture_offset": 8.0
+   },
+   "n": 1024,
+   "success": 0.193359375,
+   "ticks_to_insert": 75.69668246445498,
+   "peak_force_mean": 10.164247512817383,
+   "peak_force_p95": 15.2910737991333,
+   "declared@0.5": 0.5029296875,
+   "precision@0.5": 0.22135922330097088,
+   "false_done@0.5": 0.3916015625,
+   "declared@0.7": 0.4228515625,
+   "precision@0.7": 0.371824480369515,
+   "false_done@0.7": 0.265625,
+   "declared@0.9": 0.2978515625,
+   "precision@0.9": 0.5442622950819672,
+   "false_done@0.9": 0.1357421875
+  }
+ },
+ "provenance": {
+  "git_sha": "ad609ec",
+  "git_dirty": null,
+  "python": "3.12.16",
+  "platform": "Linux-5.15.0-97-generic-x86_64-with-glibc2.35",
+  "packages": {
+   "numpy": "2.3.1",
+   "pandas": "3.1.1",
+   "pyarrow": "26.0.1",
+   "torch": "2.11.0+cu128",
+   "lerobot": "0.7.0",
+   "rsl-rl-lib": "5.5.1",
+   "isaaclab": "3.0.0",
+   "isaacsim": "6.2.0.0",
+   "av": "15.1.0"
+  },
+  "gpus": [
+   "0, NVIDIA RTX A5000, 550.54.14, 24564 MiB",
+   "1, NVIDIA RTX A5000, 550.54.14, 24564 MiB"
+  ],
+  "cuda_visible_devices": null
+ }
+}

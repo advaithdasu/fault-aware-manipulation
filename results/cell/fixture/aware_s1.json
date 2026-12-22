@@ -1,0 +1,165 @@
+{
+ "ckpt": "runs/cell/aware_s1/ckpt_200.pt",
+ "task": "peg",
+ "num_envs": 1024,
+ "eval_seed": 777,
+ "stochastic": false,
+ "home": true,
+ "search": null,
+ "train_faults": {
+  "clean_frac": 0.3,
+  "ranges": {
+   "act_lag": [
+    0,
+    4
+   ],
+   "act_drop": [
+    0.0,
+    0.75
+   ],
+   "ft_offset": [
+    0.0,
+    3.0
+   ],
+   "ft_stale": [
+    0.0,
+    0.75
+   ],
+   "pose_lag": [
+    0,
+    4
+   ],
+   "fixture_offset": [
+    0.0,
+    6.0
+   ]
+  }
+ },
+ "settings": {
+  "clean": {
+   "fault": null,
+   "level": 0.0,
+   "faults": {},
+   "n": 1024,
+   "success": 0.9697265625,
+   "ticks_to_insert": 36.12185297079557,
+   "peak_force_mean": 10.792712211608887,
+   "peak_force_p95": 15.468011856079102,
+   "declared@0.5": 0.9931640625,
+   "precision@0.5": 0.7885939036381514,
+   "false_done@0.5": 0.2099609375,
+   "declared@0.7": 0.98828125,
+   "precision@0.7": 0.9308300395256917,
+   "false_done@0.7": 0.068359375,
+   "declared@0.9": 0.97265625,
+   "precision@0.9": 0.9608433734939759,
+   "false_done@0.9": 0.0380859375
+  },
+  "fixture_offset_2": {
+   "fault": "fixture_offset",
+   "level": 2.0,
+   "faults": {
+    "fixture_offset": 2.0
+   },
+   "n": 1024,
+   "success": 0.91796875,
+   "ticks_to_insert": 41.39787234042553,
+   "peak_force_mean": 10.876178741455078,
+   "peak_force_p95": 15.442209243774414,
+   "declared@0.5": 0.962890625,
+   "precision@0.5": 0.7352941176470589,
+   "false_done@0.5": 0.2548828125,
+   "declared@0.7": 0.9453125,
+   "precision@0.7": 0.9018595041322314,
+   "false_done@0.7": 0.0927734375,
+   "declared@0.9": 0.923828125,
+   "precision@0.9": 0.9439746300211417,
+   "false_done@0.9": 0.0517578125
+  },
+  "fixture_offset_4": {
+   "fault": "fixture_offset",
+   "level": 4.0,
+   "faults": {
+    "fixture_offset": 4.0
+   },
+   "n": 1024,
+   "success": 0.6962890625,
+   "ticks_to_insert": 55.36694677871149,
+   "peak_force_mean": 11.098245620727539,
+   "peak_force_p95": 15.411587715148926,
+   "declared@0.5": 0.8564453125,
+   "precision@0.5": 0.5815279361459521,
+   "false_done@0.5": 0.3583984375,
+   "declared@0.7": 0.82421875,
+   "precision@0.7": 0.7440758293838863,
+   "false_done@0.7": 0.2109375,
+   "declared@0.9": 0.74609375,
+   "precision@0.9": 0.8324607329842932,
+   "false_done@0.9": 0.125
+  },
+  "fixture_offset_6": {
+   "fault": "fixture_offset",
+   "level": 6.0,
+   "faults": {
+    "fixture_offset": 6.0
+   },
+   "n": 1024,
+   "success": 0.35546875,
+   "ticks_to_insert": 65.0521978021978,
+   "peak_force_mean": 11.365547180175781,
+   "peak_force_p95": 15.5452241897583,
+   "declared@0.5": 0.650390625,
+   "precision@0.5": 0.3738738738738739,
+   "false_done@0.5": 0.4072265625,
+   "declared@0.7": 0.5947265625,
+   "precision@0.7": 0.5024630541871922,
+   "false_done@0.7": 0.2958984375,
+   "declared@0.9": 0.4912109375,
+   "precision@0.9": 0.6222664015904572,
+   "false_done@0.9": 0.185546875
+  },
+  "fixture_offset_8": {
+   "fault": "fixture_offset",
+   "level": 8.0,
+   "faults": {
+    "fixture_offset": 8.0
+   },
+   "n": 1024,
+   "success": 0.1279296875,
+   "ticks_to_insert": 74.77272727272727,
+   "peak_force_mean": 11.537675857543945,
+   "peak_force_p95": 16.103548049926758,
+   "declared@0.5": 0.60546875,
+   "precision@0.5": 0.12096774193548387,
+   "false_done@0.5": 0.5322265625,
+   "declared@0.7": 0.5107421875,
+   "precision@0.7": 0.17973231357552583,
+   "false_done@0.7": 0.4189453125,
+   "declared@0.9": 0.3740234375,
+   "precision@0.9": 0.26631853785900783,
+   "false_done@0.9": 0.2744140625
+  }
+ },
+ "provenance": {
+  "git_sha": "pairs-wip",
+  "git_dirty": null,
+  "python": "3.12.16",
+  "platform": "Linux-5.15.0-97-generic-x86_64-with-glibc2.35",
+  "packages": {
+   "numpy": "2.3.1",
+   "pandas": "3.1.1",
+   "pyarrow": "26.0.1",
+   "torch": "2.11.0+cu128",
+   "lerobot": "0.7.0",
+   "rsl-rl-lib": "5.5.1",
+   "isaaclab": "3.0.0",
+   "isaacsim": "6.2.0.0",
+   "av": "15.1.0"
+  },
+  "gpus": [
+   "0, NVIDIA RTX A5000, 550.54.14, 24564 MiB",
+   "1, NVIDIA RTX A5000, 550.54.14, 24564 MiB"
+  ],
+  "cuda_visible_devices": null
+ }
+}

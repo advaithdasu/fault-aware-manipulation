@@ -1,0 +1,24 @@
+{
+ "root": "data/clean_state",
+ "fps": 20.0,
+ "episodes_meta": 500,
+ "frames_meta": 249345,
+ "lerobot_len": 249345,
+ "lerobot_episodes": 500,
+ "row_count_mismatches": [],
+ "video_mismatches": [],
+ "sample_keys": [
+  "action",
+  "capture_time.state",
+  "episode_index",
+  "frame_index",
+  "index",
+  "observation.environment_state",
+  "observation.state",
+  "sim_time",
+  "task",
+  "task_index",
+  "timestamp"
+ ],
+ "ok": true
+}

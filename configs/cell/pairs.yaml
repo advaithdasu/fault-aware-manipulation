@@ -1,0 +1,12 @@
+# Two faults at once. Each fault sits at the largest level that wasn't harmful on its own for
+# stock FORGE (results/cell/summary.md), i.e. a level a cell might accept as within tolerance.
+# Runs clean, each single and all 15 pairs on the main grid's eval layouts.
+eval_seed: 777
+singles:
+  act_lag: 1
+  act_drop: 0.5
+  ft_offset: 2
+  ft_stale: 0.25
+  pose_lag: 2
+  fixture_offset: 2
+pairs: all

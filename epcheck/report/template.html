@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f6f6f4;
+  --surface: #ffffff;
+  --text: #191919;
+  --text-2: #5f5f5f;
+  --line: #e3e3e0;
+  --grid: #ececea;
+  --hover: #f1f4f9;
+  --accent: #257de0;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --good: #0a8f1f;
+  --good-fill: #0aac23;
+  --warn: #9a6a00;
+  --warn-fill: #fbb315;
+  --crit: #c22f30;
+  --crit-fill: #dc3c3d;
+  --info-fill: #a9a9a6;
+  --trim-fill: #84b9f3;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #121212; --surface: #191919; --text: #efefef; --text-2: #a0a0a0;
+    --line: #2e2e2e; --grid: #262626; --hover: #22262d; --accent: #338ced;
+    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888;
+    --good: #3fc457; --warn: #fbb315; --crit: #ff7b7b; --info-fill: #6d6d6d; --trim-fill: #519ced;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #121212; --surface: #191919; --text: #efefef; --text-2: #a0a0a0;
+  --line: #2e2e2e; --grid: #262626; --hover: #22262d; --accent: #338ced;
+  --series-1: #338ced; --series-2: #e76624; --series-3: #00a888;
+  --good: #3fc457; --warn: #fbb315; --crit: #ff7b7b; --info-fill: #6d6d6d; --trim-fill: #519ced;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 1180px; margin: 0 auto; padding: 20px 16px 60px; }
+header { display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline; justify-content: space-between; }
+h1 { font-size: 20px; margin: 0; font-weight: 650; }
+h2 { font-size: 15px; margin: 28px 0 10px; font-weight: 650; }
+h3 { font-size: 13px; margin: 18px 0 6px; font-weight: 600; color: var(--text-2); }
+.meta { color: var(--text-2); font-size: 13px; }
+.meta code, td code { font-family: var(--mono); font-size: 12px; }
+.tools { display: flex; gap: 8px; }
+button, select, input {
+  font: inherit; color: var(--text); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px;
+}
+button { cursor: pointer; }
+button:hover { background: var(--hover); }
+button[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 16px; }
+.tile .n { font-size: 26px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.tile .l { color: var(--text-2); font-size: 13px; display: flex; gap: 6px; align-items: center; }
+.sev { display: inline-flex; align-items: center; gap: 5px; font-weight: 600; white-space: nowrap; }
+.sev i { font-style: normal; display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 4px; font-size: 11px; color: #fff; }
+.s-clean i, .s-good i { background: var(--good-fill); }
+.s-trim i { background: var(--trim-fill); }
+.s-check i, .s-warn i { background: var(--warn-fill); color: #191919; }
+.s-problem i, .s-critical i { background: var(--crit-fill); }
+.s-info i { background: var(--info-fill); }
+.s-clean, .s-good { color: var(--good); }
+.s-check, .s-warn { color: var(--warn); }
+.s-problem, .s-critical { color: var(--crit); }
+.s-trim, .s-info { color: var(--text-2); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+.filters input { flex: 1 1 180px; min-width: 0; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--text-2); font-weight: 600; font-size: 12px; position: sticky; top: 0; background: var(--surface); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+#episodes tbody tr { cursor: pointer; }
+#episodes tbody tr:hover { background: var(--hover); }
+#episodes tbody tr.sel { background: var(--hover); box-shadow: inset 3px 0 0 var(--accent); }
+.msg { color: var(--text-2); }
+.more { margin-top: 8px; }
+.top li { margin: 2px 0; }
+.top { margin: 0; padding-left: 18px; }
+#detail { margin-top: 18px; }
+.chart { position: relative; margin-top: 4px; }
+.chart svg { display: block; width: 100%; overflow: visible; }
+.chart text { fill: var(--text-2); font-size: 11px; font-family: inherit; }
+.axis line, .grid line { stroke: var(--grid); }
+.lane-label { fill: var(--text); font-size: 12px; }
+.tip {
+  position: absolute; pointer-events: none; background: var(--surface); color: var(--text);
+  border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; font-size: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.12); white-space: nowrap; display: none; z-index: 5;
+}
+.legend { display: flex; gap: 14px; font-size: 12px; color: var(--text-2); margin: 2px 0 0 92px; flex-wrap: wrap; }
+.legend span::before { content: ""; display: inline-block; width: 12px; height: 2px; margin-right: 5px; vertical-align: middle; background: var(--c); }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 760px) { .grid2 { grid-template-columns: 1fr; } .legend { margin-left: 0; } }
+.empty { color: var(--text-2); font-style: italic; }
+.note { color: var(--text-2); font-size: 12px; margin-top: 6px; }
+.hide-info .info-row { display: none; }
+label.meta input { margin: 0 4px 6px 0; vertical-align: middle; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div>
+    <h1 id="title"></h1>
+    <div class="meta" id="meta"></div>
+  </div>
+  <div class="tools">
+    <button id="copy" type="button">Copy summary as Markdown</button>
+    <select id="theme" aria-label="Theme">
+      <option value="">Auto theme</option><option value="light">Light</option><option value="dark">Dark</option>
+    </select>
+  </div>
+</header>
+
+<section class="tiles" id="tiles"></section>
+
+<h2>Most common findings</h2>
+<div class="card"><ul class="top" id="top"></ul></div>
+
+<h2>Episodes</h2>
+<div class="card">
+  <div class="filters">
+    <span class="meta">Show</span>
+    <span id="vfilter"></span>
+    <input id="search" type="search" placeholder="Filter by episode or finding">
+  </div>
+  <div class="tablewrap">
+    <table id="episodes">
+      <thead><tr>
+        <th>Episode</th><th>Verdict</th><th class="num">Rows</th><th class="num">Seconds</th>
+        <th>Time</th><th class="num">Warn</th><th class="num">Critical</th><th>Worst finding</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <div class="more"><button id="more" type="button" hidden>Show more</button></div>
+</div>
+
+<section id="detail"></section>
+</main>
+
+<script id="scan" type="application/json">__DATA__</script>
+<script>
+(() => {
+const D = JSON.parse(document.getElementById("scan").textContent);
+const RANK = { info: 0, warn: 1, critical: 2 };
+const VRANK = { clean: 0, trim: 1, check: 2, problem: 3 };
+const ICON = { clean: "✓", good: "✓", trim: "✂", check: "!", warn: "!", problem: "✕", critical: "✕", info: "i" };
+const CHECKS = ["missing", "timing", "sync", "stale", "frozen", "jumps", "lag", "idle"];
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const sev = (s, label) => `<span class="sev s-${s}"><i aria-hidden="true">${ICON[s]}</i>${esc(label ?? s)}</span>`;
+const fmt = (v, d = 2) => v == null ? "–" : (Math.abs(v) >= 100 ? v.toFixed(0) : Math.abs(v) >= 10 ? v.toFixed(1) : v.toFixed(d));
+
+// theme
+const themeSel = document.getElementById("theme");
+try { themeSel.value = localStorage.getItem("epcheck-theme") || ""; } catch (e) {}
+const applyTheme = () => {
+  if (themeSel.value) document.documentElement.dataset.theme = themeSel.value;
+  else delete document.documentElement.dataset.theme;
+  try { localStorage.setItem("epcheck-theme", themeSel.value); } catch (e) {}
+};
+themeSel.onchange = applyTheme; applyTheme();
+
+// header
+const ds = D.dataset, S = D.summary;
+document.getElementById("title").textContent = ds.name;
+const modes = Object.entries(S.time_modes).map(([k, n]) => `${n} ${k}`).join(", ");
+document.getElementById("meta").innerHTML =
+  `${esc(ds.format)} · ${ds.fps ?? "?"} fps · ${ds.episodes_scanned} episodes · timestamps: ${esc(modes)}` +
+  (ds.video_decoded ? "" : " · video not decoded") +
+  ` · epcheck ${esc(D.epcheck_version)} · <code>${esc(ds.path)}</code>`;
+
+const tiles = document.getElementById("tiles");
+const total = ds.episodes_scanned || 1;
+const vlabel = { clean: "clean", trim: "trim (idle only)", check: "check (warnings)", problem: "problem (critical)" };
+for (const v of ["clean", "trim", "check", "problem"]) {
+  const n = S.verdicts[v] || 0;
+  tiles.insertAdjacentHTML("beforeend",
+    `<div class="card tile"><div class="n">${n}</div><div class="l">${sev(v, vlabel[v])} · ${(100 * n / total).toFixed(1)}%</div></div>`);
+}
+
+const top = document.getElementById("top");
+top.innerHTML = S.top_findings.length
+  ? S.top_findings.map(t => `<li><code>${esc(t.check)}/${esc(t.kind)}</code>: ${t.episodes} episode${t.episodes === 1 ? "" : "s"} (${(100 * t.episodes / total).toFixed(1)}%)</li>`).join("")
+  : `<li class="empty">No warnings or critical findings.</li>`;
+
+// episode table
+const eps = D.episodes.map(e => {
+  const nw = e.findings.filter(f => f.severity === "warn").length;
+  const nc = e.findings.filter(f => f.severity === "critical").length;
+  const worst = e.findings.slice().sort((a, b) => RANK[b.severity] - RANK[a.severity] || (b.value ?? 0) - (a.value ?? 0))[0];
+  return { e, nw, nc, worst: worst && worst.severity !== "info" ? worst : (e.verdict === "trim" ? e.findings.find(f => f.check === "idle") : null) };
+}).sort((a, b) => VRANK[b.e.verdict] - VRANK[a.e.verdict] || b.nc - a.nc || b.nw - a.nw);
+
+const active = new Set(["trim", "check", "problem"]);
+if (!eps.some(r => r.e.verdict !== "clean")) active.add("clean");
+const vf = document.getElementById("vfilter");
+for (const v of ["problem", "check", "trim", "clean"]) {
+  const b = document.createElement("button");
+  b.type = "button"; b.innerHTML = sev(v); b.setAttribute("aria-pressed", active.has(v));
+  b.onclick = () => { active.has(v) ? active.delete(v) : active.add(v); b.setAttribute("aria-pressed", active.has(v)); limit = 200; draw(); };
+  vf.appendChild(b); vf.append(" ");
+}
+const search = document.getElementById("search");
+search.oninput = () => { limit = 200; draw(); };
+let limit = 200, selected = null;
+const tbody = document.querySelector("#episodes tbody");
+const moreBtn = document.getElementById("more");
+moreBtn.onclick = () => { limit += 500; draw(); };
+
+function draw() {
+  const q = search.value.trim().toLowerCase();
+  const rows = eps.filter(r => active.has(r.e.verdict) && (!q ||
+    String(r.e.episode).toLowerCase().includes(q) ||
+    r.e.findings.some(f => (f.check + "/" + f.kind + " " + (f.stream || "") + " " + f.message).toLowerCase().includes(q))));
+  tbody.innerHTML = rows.slice(0, limit).map(r => `<tr data-ep="${esc(r.e.episode)}" class="${r.e.episode === selected ? "sel" : ""}">
+    <td><code>${esc(r.e.episode)}</code></td><td>${sev(r.e.verdict)}</td>
+    <td class="num">${r.e.rows}</td><td class="num">${fmt(r.e.duration_s, 1)}</td><td>${esc(r.e.time_mode)}</td>
+    <td class="num">${r.nw || ""}</td><td class="num">${r.nc || ""}</td>
+    <td>${r.worst ? `<code>${esc(r.worst.check)}/${esc(r.worst.kind)}</code> <span class="msg">${esc(r.worst.message)}</span>` : ""}</td></tr>`).join("")
+    || `<tr><td colspan="8" class="empty">No episodes match.</td></tr>`;
+  moreBtn.hidden = rows.length <= limit;
+  moreBtn.textContent = `Show more (${rows.length - limit} hidden)`;
+}
+tbody.onclick = ev => {
+  const tr = ev.target.closest("tr[data-ep]");
+  if (!tr) return;
+  selected = tr.dataset.ep; draw(); showDetail(selected);
+  document.getElementById("detail").scrollIntoView({ behavior: "smooth", block: "start" });
+};
+draw();
+
+// markdown summary
+document.getElementById("copy").onclick = async ev => {
+  const v = S.verdicts;
+  const lines = [
+    `**epcheck: ${ds.name}** (${ds.episodes_scanned} episodes, ${ds.fps} fps, timestamps: ${modes})`, "",
+    "| verdict | episodes | share |", "|---|---:|---:|",
+    ...["clean", "trim", "check", "problem"].map(k => `| ${k} | ${v[k] || 0} | ${(100 * (v[k] || 0) / total).toFixed(1)}% |`),
+  ];
+  if (S.top_findings.length) {
+    lines.push("", "Most common findings:");
+    for (const t of S.top_findings.slice(0, 5)) lines.push(`- \`${t.check}/${t.kind}\`: ${t.episodes} episodes`);
+  }
+  const text = lines.join("\n");
+  try { await navigator.clipboard.writeText(text); ev.target.textContent = "Copied"; }
+  catch (e) { window.prompt("Copy the summary:", text); }
+  setTimeout(() => ev.target.textContent = "Copy summary as Markdown", 1500);
+};
+
+// detail view
+const NS = "http://www.w3.org/2000/svg";
+const PAD_L = 92, PAD_R = 16;
+let hoverLines = [];
+
+function el(tag, attrs, parent) {
+  const n = document.createElementNS(NS, tag);
+  for (const k in attrs) n.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(n);
+  return n;
+}
+function ticks(max, n = 6) {
+  if (!(max > 0)) return [0];
+  const raw = max / n, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+  const step = [1, 2, 2.5, 5, 10].map(s => s * mag).find(s => s >= raw);
+  const out = []; for (let v = 0; v <= max + 1e-9; v += step) out.push(+v.toFixed(6));
+  return out;
+}
+function isEpisodeLevel(f, dur) { return f.t_start <= 0.001 && f.t_end >= dur - 1.5 / (D.dataset.fps || 30) && f.check !== "idle"; }
+
+function attachHover(wrap, svg, width, x2t, describe) {
+  const tip = document.createElement("div"); tip.className = "tip"; wrap.appendChild(tip);
+  const line = el("line", { y1: 0, y2: svg.getAttribute("height"), stroke: "var(--text-2)", "stroke-width": 1, "stroke-dasharray": "3 3", visibility: "hidden" }, svg);
+  hoverLines.push(line);
+  const move = ev => {
+    const r = svg.getBoundingClientRect();
+    const px = (ev.clientX - r.left) * (width / r.width);
+    if (px < PAD_L || px > width - PAD_R) { leave(); return; }
+    const t = x2t(px);
+    for (const l of hoverLines) { l.setAttribute("x1", px); l.setAttribute("x2", px); l.setAttribute("visibility", "visible"); }
+    document.querySelectorAll("#detail .tip").forEach(x => x.style.display = "none");
+    const html = describe(t, ev);
+    if (!html) return;
+    tip.innerHTML = html; tip.style.display = "block";
+    const left = ev.clientX - wrap.getBoundingClientRect().left + 12;
+    tip.style.left = Math.min(left, wrap.clientWidth - tip.offsetWidth - 4) + "px";
+    tip.style.top = (ev.clientY - wrap.getBoundingClientRect().top + 12) + "px";
+  };
+  const leave = () => { hoverLines.forEach(l => l.setAttribute("visibility", "hidden")); tip.style.display = "none"; };
+  svg.addEventListener("mousemove", move); svg.addEventListener("mouseleave", leave);
+}
+
+function lanes(container, e, width) {
+  const dur = e.duration_s, laneH = 22, top = 6, h = top + CHECKS.length * laneH + 24;
+  const wrap = document.createElement("div"); wrap.className = "chart"; container.appendChild(wrap);
+  const svg = el("svg", { viewBox: `0 0 ${width} ${h}`, height: h, role: "img", "aria-label": "Fault timeline, one lane per check" }, wrap);
+  const x = t => PAD_L + (width - PAD_L - PAD_R) * (dur > 0 ? t / dur : 0);
+  const g = el("g", { class: "grid" }, svg);
+  for (const t of ticks(dur)) {
+    el("line", { x1: x(t), x2: x(t), y1: top, y2: top + CHECKS.length * laneH }, g);
+    el("text", { x: x(t), y: h - 6, "text-anchor": "middle" }, svg).textContent = t + " s";
+  }
+  const events = e.findings.filter(f => !isEpisodeLevel(f, dur) && (f.severity !== "info" || f.check === "idle"));
+  CHECKS.forEach((c, i) => {
+    const y = top + i * laneH;
+    el("line", { x1: PAD_L, x2: width - PAD_R, y1: y + laneH - 0.5, y2: y + laneH - 0.5, stroke: "var(--grid)" }, svg);
+    const lab = el("text", { x: PAD_L - 10, y: y + laneH / 2 + 4, "text-anchor": "end", class: "lane-label" }, svg);
+    lab.textContent = c;
+    const skipped = e.skipped && e.skipped[c];
+    if (skipped) { lab.setAttribute("opacity", 0.45); }
+    for (const f of events.filter(f => f.check === c).sort((a, b) => RANK[a.severity] - RANK[b.severity])) {
+      const x0 = x(f.t_start), x1 = Math.max(x(f.t_end), x0 + 4);
+      const fill = f.severity === "critical" ? "var(--crit-fill)" : f.severity === "warn" ? "var(--warn-fill)" : (c === "idle" ? "var(--trim-fill)" : "var(--info-fill)");
+      el("rect", { x: x0, y: y + 4, width: x1 - x0, height: laneH - 9, rx: 3, fill, stroke: "var(--surface)", "stroke-width": 1.5 }, svg);
+    }
+  });
+  attachHover(wrap, svg, width, px => (px - PAD_L) / (width - PAD_L - PAD_R) * dur, (t, ev) => {
+    const r = svg.getBoundingClientRect();
+    const py = (ev.clientY - r.top) * (h / r.height);
+    const lane = CHECKS[Math.floor((py - top) / laneH)];
+    const tol = 3 / (width - PAD_L - PAD_R) * dur * (width / r.width);
+    const hit = events.filter(f => f.check === lane && t >= f.t_start - tol && t <= Math.max(f.t_end, f.t_start + tol * 1.5) + tol);
+    let s = `<b>${t.toFixed(2)} s</b>`;
+    if (lane && e.skipped && e.skipped[lane]) s += `<br><span class="msg">${esc(lane)}: ${esc(e.skipped[lane])}</span>`;
+    for (const f of hit.slice(0, 4)) s += `<br>${sev(f.severity)} <code>${esc(f.kind)}</code> ${esc(f.stream || "")}<br><span class="msg">${esc(f.message)}</span>`;
+    return s;
+  });
+}
+
+function series(container, label, unit, lines, dur, width) {
+  const h = 130, top = 8, bottom = 22;
+  const box = document.createElement("div"); container.appendChild(box);
+  box.insertAdjacentHTML("beforeend", `<h3>${esc(label)}</h3>`);
+  if (lines.length > 1)
+    box.insertAdjacentHTML("beforeend", `<div class="legend">${lines.map((l, i) => `<span style="--c: var(--series-${i + 1})">${esc(l.name)}</span>`).join("")}</div>`);
+  const wrap = document.createElement("div"); wrap.className = "chart"; box.appendChild(wrap);
+  const svg = el("svg", { viewBox: `0 0 ${width} ${h}`, height: h, role: "img", "aria-label": label }, wrap);
+  const all = lines.flatMap(l => l.y);
+  let lo = Math.min(0, ...all), hi = Math.max(...all);
+  if (!(hi > lo)) hi = lo + 1;
+  hi += (hi - lo) * 0.08;
+  const x = t => PAD_L + (width - PAD_L - PAD_R) * (dur > 0 ? t / dur : 0);
+  const y = v => top + (h - top - bottom) * (1 - (v - lo) / (hi - lo));
+  const g = el("g", { class: "grid" }, svg);
+  const yt = ticks(hi - lo, 3).map(v => v + lo);
+  for (const v of yt) {
+    el("line", { x1: PAD_L, x2: width - PAD_R, y1: y(v), y2: y(v) }, g);
+    el("text", { x: PAD_L - 8, y: y(v) + 4, "text-anchor": "end" }, svg).textContent = fmt(v, 1) + (unit ? " " + unit : "");
+  }
+  for (const t of ticks(dur)) el("text", { x: x(t), y: h - 6, "text-anchor": "middle" }, svg).textContent = t + " s";
+  lines.forEach((l, i) => {
+    const d = l.x.map((t, k) => `${k ? "L" : "M"}${x(t).toFixed(1)},${y(l.y[k]).toFixed(1)}`).join("");
+    el("path", { d, fill: "none", stroke: `var(--series-${i + 1})`, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }, svg);
+    if (l.x.length < 40) l.x.forEach((t, k) => el("circle", { cx: x(t), cy: y(l.y[k]), r: 4, fill: `var(--series-${i + 1})`, stroke: "var(--surface)", "stroke-width": 2 }, svg));
+  });
+  attachHover(wrap, svg, width, px => (px - PAD_L) / (width - PAD_L - PAD_R) * dur, t => {
+    let s = `<b>${t.toFixed(2)} s</b>`;
+    for (const l of lines) {
+      if (!l.x.length) continue;
+      let k = 0, best = Infinity;
+      for (let j = 0; j < l.x.length; j++) { const d = Math.abs(l.x[j] - t); if (d < best) { best = d; k = j; } }
+      s += `<br>${lines.length > 1 ? esc(l.name) + ": " : ""}${fmt(l.y[k])} ${esc(unit)}`;
+    }
+    return s;
+  });
+}
+
+function showDetail(id) {
+  const e = D.episodes.find(x => String(x.episode) === String(id));
+  const det = document.getElementById("detail");
+  hoverLines = [];
+  det.innerHTML = "";
+  const card = document.createElement("div"); card.className = "card"; det.appendChild(card);
+  const width = Math.max(320, Math.min(1140, card.clientWidth - 32));
+  card.insertAdjacentHTML("beforeend", `<h2 style="margin-top:0">Episode <code>${esc(e.episode)}</code> ${sev(e.verdict)}</h2>
+    <div class="meta">${e.rows} rows · ${fmt(e.duration_s, 1)} s · ${e.fps} fps · timestamps: ${esc(e.time_mode)}${e.time_source ? ` (<code>${esc(e.time_source)}</code>)` : ""}${e.streams.length ? " · streams: " + e.streams.map(esc).join(", ") : ""}</div>
+    <h3>Fault timeline</h3>`);
+  lanes(card, e, width);
+  card.insertAdjacentHTML("beforeend", `<div class="note">Marks show where each finding sits in the episode. Episode-wide measurements are in the table below. Greyed lane names were skipped for this episode.</div>`);
+
+  const sr = e.series || {};
+  const panels = [];
+  if (sr["timing:tick_interval_ms"]) panels.push(["Tick interval", "ms", [{ name: "interval", ...sr["timing:tick_interval_ms"] }]]);
+  const ages = Object.keys(sr).filter(k => k.startsWith("sync:age_ms:")).slice(0, 3).map(k => ({ name: k.split(":").pop(), ...sr[k] }));
+  if (ages.length) panels.push(["Sample age per stream", "ms", ages]);
+  if (sr["lag:lag_ticks"]) panels.push(["Action-to-state lag", "ticks", [{ name: "lag", ...sr["lag:lag_ticks"] }]]);
+  if (panels.length) for (const [l, u, ls] of panels) series(card, l, u, ls, e.duration_s, width);
+  else card.insertAdjacentHTML("beforeend", `<p class="empty">No time series for this episode (nominal timestamps and no stream capture times).</p>`);
+
+  const grid = document.createElement("div"); grid.className = "grid2"; card.appendChild(grid);
+  const fsorted = e.findings.slice().sort((a, b) => RANK[b.severity] - RANK[a.severity] || a.t_start - b.t_start);
+  const frow = f => `<tr class="${f.severity === "info" && f.check !== "idle" ? "info-row" : ""}"><td>${sev(f.severity)}</td><td><code>${esc(f.check)}/${esc(f.kind)}</code></td><td>${esc(f.stream || "")}<br><span class="msg">${fmt(f.t_start)}–${fmt(f.t_end)} s</span></td><td class="num">${fmt(f.value)} ${esc(f.unit)}</td><td class="msg">${esc(f.message)}</td></tr>`;
+  const nInfo = fsorted.filter(f => f.severity === "info" && f.check !== "idle").length;
+  grid.insertAdjacentHTML("beforeend", `<div><h3>Findings</h3>${nInfo ? `<label class="meta"><input type="checkbox" class="showinfo"> show ${nInfo} info-level measurements</label>` : ""}<div class="tablewrap"><table class="findings hide-info"><thead><tr><th>Severity</th><th>Check</th><th>Where</th><th class="num">Value</th><th>Detail</th></tr></thead><tbody>${
+    fsorted.map(frow).join("") || `<tr><td colspan="5" class="empty">None</td></tr>`}</tbody></table></div></div>`);
+  const cb = grid.querySelector(".showinfo");
+  if (cb) cb.onchange = () => grid.querySelector("table.findings").classList.toggle("hide-info", !cb.checked);
+  const mrows = [];
+  for (const [c, m] of Object.entries(e.measurements || {}))
+    for (const [k, v] of Object.entries(m)) {
+      if (v && typeof v === "object" && !Array.isArray(v)) for (const [k2, v2] of Object.entries(v)) mrows.push([c, `${k} ${k2}`, v2]);
+      else mrows.push([c, k, v]);
+    }
+  const skipped = Object.entries(e.skipped || {}).map(([c, why]) => `<tr><td><code>${esc(c)}</code></td><td colspan="2" class="msg">skipped: ${esc(why)}</td></tr>`).join("");
+  grid.insertAdjacentHTML("beforeend", `<div><h3>Measurements</h3><div class="tablewrap"><table><thead><tr><th>Check</th><th>Measure</th><th class="num">Value</th></tr></thead><tbody>${
+    mrows.map(([c, k, v]) => `<tr><td><code>${esc(c)}</code></td><td>${esc(k)}</td><td class="num">${typeof v === "number" ? fmt(v) : esc(Array.isArray(v) ? v.map(z => typeof z === "number" ? fmt(z) : z).join(" – ") : v)}</td></tr>`).join("")}${skipped}</tbody></table></div></div>`);
+}
+
+const first = eps.find(r => r.e.verdict !== "clean") || eps[0];
+if (first) { selected = String(first.e.episode); draw(); showDetail(selected); }
+let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => selected && showDetail(selected), 200); });
+})();
+</script>
+</body>
+</html>

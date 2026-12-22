@@ -1,0 +1,547 @@
+{
+ "log_dir": "runs/cell/aware_s0/logs",
+ "thresholds": "configs/cell/thresholds.stock_s0_clean.yaml",
+ "settings": {
+  "act_drop_0.25": {
+   "episodes": 64,
+   "flagged": 0.0625,
+   "expected_check": [
+    "lag",
+    "jumps"
+   ],
+   "expected_check_rate": 0.0625,
+   "by_kind": {
+    "lag/lag_vs_dataset_ticks": 0.046875,
+    "lag/lag_ms": 0.015625
+   },
+   "log_level": {
+    "flagged": 0.773,
+    "expected_kind": "lag_shift_ticks",
+    "expected_kind_rate": 0.773,
+    "by_kind": {
+     "lag_shift_ticks": 0.773
+    },
+    "batch": 64
+   }
+  },
+  "act_drop_0.5": {
+   "episodes": 64,
+   "flagged": 0.0625,
+   "expected_check": [
+    "lag",
+    "jumps"
+   ],
+   "expected_check_rate": 0.0625,
+   "by_kind": {
+    "lag/lag_ms": 0.046875,
+    "lag/lag_range_ticks": 0.015625
+   },
+   "log_level": {
+    "flagged": 0.935,
+    "expected_kind": "lag_shift_ticks",
+    "expected_kind_rate": 0.935,
+    "by_kind": {
+     "lag_shift_ticks": 0.935
+    },
+    "batch": 64
+   }
+  },
+  "act_drop_0.75": {
+   "episodes": 64,
+   "flagged": 0.09375,
+   "expected_check": [
+    "lag",
+    "jumps"
+   ],
+   "expected_check_rate": 0.09375,
+   "by_kind": {
+    "lag/lag_ms": 0.046875,
+    "lag/lag_vs_dataset_ticks": 0.046875
+   },
+   "log_level": {
+    "flagged": 1.0,
+    "expected_kind": "lag_shift_ticks",
+    "expected_kind_rate": 1.0,
+    "by_kind": {
+     "lag_shift_ticks": 1.0
+    },
+    "batch": 64
+   }
+  },
+  "act_drop_0.9": {
+   "episodes": 64,
+   "flagged": 0.234375,
+   "expected_check": [
+    "lag",
+    "jumps"
+   ],
+   "expected_check_rate": 0.234375,
+   "by_kind": {
+    "lag/lag_ms": 0.140625,
+    "lag/lag_vs_dataset_ticks": 0.0625,
+    "lag/lag_range_ticks": 0.03125
+   },
+   "log_level": {
+    "flagged": 1.0,
+    "expected_kind": "lag_shift_ticks",
+    "expected_kind_rate": 1.0,
+    "by_kind": {
+     "lag_shift_ticks": 1.0
+    },
+    "batch": 64
+   }
+  },
+  "act_lag_1": {
+   "episodes": 64,
+   "flagged": 0.234375,
+   "expected_check": [
+    "lag"
+   ],
+   "expected_check_rate": 0.234375,
+   "by_kind": {
+    "lag/lag_ms": 0.140625,
+    "lag/lag_vs_dataset_ticks": 0.09375
+   },
+   "log_level": {
+    "flagged": 1.0,
+    "expected_kind": "lag_shift_ticks",
+    "expected_kind_rate": 1.0,
+    "by_kind": {
+     "lag_shift_ticks": 1.0
+    },
+    "batch": 64
+   }
+  },
+  "act_lag_2": {
+   "episodes": 64,
+   "flagged": 0.09375,
+   "expected_check": [
+    "lag"
+   ],
+   "expected_check_rate": 0.09375,
+   "by_kind": {
+    "lag/lag_ms": 0.046875,
+    "lag/lag_vs_dataset_ticks": 0.046875,
+    "lag/lag_range_ticks": 0.015625
+   },
+   "log_level": {
+    "flagged": 1.0,
+    "expected_kind": "lag_shift_ticks",
+    "expected_kind_rate": 1.0,
+    "by_kind": {
+     "lag_shift_ticks": 1.0
+    },
+    "batch": 64
+   }
+  },
+  "act_lag_4": {
+   "episodes": 64,
+   "flagged": 0.046875,
+   "expected_check": [
+    "lag"
+   ],
+   "expected_check_rate": 0.046875,
+   "by_kind": {
+    "lag/lag_ms": 0.03125,
+    "lag/lag_vs_dataset_ticks": 0.015625
+   },
+   "log_level": {
+    "flagged": 1.0,
+    "expected_kind": "lag_shift_ticks",
+    "expected_kind_rate": 1.0,
+    "by_kind": {
+     "lag_shift_ticks": 1.0
+    },
+    "batch": 64
+   }
+  },
+  "act_lag_8": {
+   "episodes": 64,
+   "flagged": 0.265625,
+   "expected_check": [
+    "lag"
+   ],
+   "expected_check_rate": 0.265625,
+   "by_kind": {
+    "lag/lag_range_ticks": 0.203125,
+    "lag/lag_vs_dataset_ticks": 0.03125,
+    "lag/lag_ms": 0.03125
+   },
+   "log_level": {
+    "flagged": 1.0,
+    "expected_kind": "lag_shift_ticks",
+    "expected_kind_rate": 1.0,
+    "by_kind": {
+     "lag_shift_ticks": 1.0
+    },
+    "batch": 64
+   }
+  },
+  "clean": {
+   "episodes": 64,
+   "flagged": 0.046875,
+   "expected_check": [],
+   "expected_check_rate": null,
+   "by_kind": {
+    "lag/lag_vs_dataset_ticks": 0.03125,
+    "lag/lag_ms": 0.015625
+   },
+   "log_level": {
+    "flagged": 0.2545,
+    "expected_kind": null,
+    "expected_kind_rate": null,
+    "by_kind": {
+     "lag_shift_ticks": 0.2545
+    },
+    "batch": 64
+   }
+  },
+  "fixture_offset_2": {
+   "episodes": 64,
+   "flagged": 0.03125,
+   "expected_check": [],
+   "expected_check_rate": null,
+   "by_kind": {
+    "lag/lag_ms": 0.03125
+   },
+   "log_level": {
+    "flagged": 0.071,
+    "expected_kind": null,
+    "expected_kind_rate": null,
+    "by_kind": {
+     "lag_shift_ticks": 0.071
+    },
+    "batch": 64
+   }
+  },
+  "fixture_offset_4": {
+   "episodes": 64,
+   "flagged": 0.046875,
+   "expected_check": [],
+   "expected_check_rate": null,
+   "by_kind": {
+    "lag/lag_range_ticks": 0.03125,
+    "lag/lag_ms": 0.015625
+   },
+   "log_level": {
+    "flagged": 0.4015,
+    "expected_kind": null,
+    "expected_kind_rate": null,
+    "by_kind": {
+     "lag_shift_ticks": 0.4015
+    },
+    "batch": 64
+   }
+  },
+  "fixture_offset_6": {
+   "episodes": 64,
+   "flagged": 0.03125,
+   "expected_check": [],
+   "expected_check_rate": null,
+   "by_kind": {
+    "lag/lag_ms": 0.015625,
+    "lag/lag_vs_dataset_ticks": 0.015625,
+    "lag/lag_range_ticks": 0.015625
+   },
+   "log_level": {
+    "flagged": 0.088,
+    "expected_kind": null,
+    "expected_kind_rate": null,
+    "by_kind": {
+     "lag_shift_ticks": 0.088
+    },
+    "batch": 64
+   }
+  },
+  "fixture_offset_8": {
+   "episodes": 64,
+   "flagged": 0.203125,
+   "expected_check": [],
+   "expected_check_rate": null,
+   "by_kind": {
+    "lag/lag_range_ticks": 0.203125
+   },
+   "log_level": {
+    "flagged": 0.2405,
+    "expected_kind": null,
+    "expected_kind_rate": null,
+    "by_kind": {
+     "lag_shift_ticks": 0.2405
+    },
+    "batch": 64
+   }
+  },
+  "ft_offset_1": {
+   "episodes": 64,
+   "flagged": 0.140625,
+   "expected_check": [
+    "wrench"
+   ],
+   "expected_check_rate": 0.0,
+   "by_kind": {
+    "lag/lag_vs_dataset_ticks": 0.078125,
+    "lag/lag_ms": 0.0625
+   },
+   "log_level": {
+    "flagged": 0.954,
+    "expected_kind": "ft_offset_shift",
+    "expected_kind_rate": 0.8885,
+    "by_kind": {
+     "lag_shift_ticks": 0.5665,
+     "ft_offset_shift": 0.8885
+    },
+    "batch": 64
+   }
+  },
+  "ft_offset_2": {
+   "episodes": 64,
+   "flagged": 0.109375,
+   "expected_check": [
+    "wrench"
+   ],
+   "expected_check_rate": 0.015625,
+   "by_kind": {
+    "lag/lag_ms": 0.0625,
+    "wrench/ft_rest_offset": 0.015625,
+    "lag/lag_range_ticks": 0.015625,
+    "lag/lag_vs_dataset_ticks": 0.015625
+   },
+   "log_level": {
+    "flagged": 1.0,
+    "expected_kind": "ft_offset_shift",
+    "expected_kind_rate": 1.0,
+    "by_kind": {
+     "ft_offset_shift": 1.0,
+     "lag_shift_ticks": 0.192
+    },
+    "batch": 64
+   }
+  },
+  "ft_offset_3": {
+   "episodes": 64,
+   "flagged": 0.140625,
+   "expected_check": [
+    "wrench"
+   ],
+   "expected_check_rate": 0.09375,
+   "by_kind": {
+    "wrench/ft_rest_offset": 0.09375,
+    "lag/lag_vs_dataset_ticks": 0.03125,
+    "lag/lag_ms": 0.015625,
+    "lag/lag_range_ticks": 0.015625
+   },
+   "log_level": {
+    "flagged": 1.0,
+    "expected_kind": "ft_offset_shift",
+    "expected_kind_rate": 1.0,
+    "by_kind": {
+     "ft_offset_shift": 1.0,
+     "lag_shift_ticks": 0.025
+    },
+    "batch": 64
+   }
+  },
+  "ft_offset_5": {
+   "episodes": 64,
+   "flagged": 0.984375,
+   "expected_check": [
+    "wrench"
+   ],
+   "expected_check_rate": 0.984375,
+   "by_kind": {
+    "wrench/ft_rest_offset": 0.984375,
+    "lag/lag_range_ticks": 0.015625,
+    "lag/lag_ms": 0.015625
+   },
+   "log_level": {
+    "flagged": 1.0,
+    "expected_kind": "ft_offset_shift",
+    "expected_kind_rate": 1.0,
+    "by_kind": {
+     "ft_offset_shift": 1.0,
+     "lag_shift_ticks": 0.001
+    },
+    "batch": 64
+   }
+  },
+  "ft_stale_0.25": {
+   "episodes": 64,
+   "flagged": 1.0,
+   "expected_check": [
+    "wrench"
+   ],
+   "expected_check_rate": 1.0,
+   "by_kind": {
+    "wrench/ft_stall_ms": 1.0,
+    "wrench/ft_stall_pct": 1.0,
+    "lag/lag_vs_dataset_ticks": 0.046875,
+    "lag/lag_ms": 0.015625,
+    "lag/lag_range_ticks": 0.015625
+   },
+   "log_level": {
+    "flagged": 0.4415,
+    "expected_kind": null,
+    "expected_kind_rate": null,
+    "by_kind": {
+     "lag_shift_ticks": 0.4415
+    },
+    "batch": 64
+   }
+  },
+  "ft_stale_0.5": {
+   "episodes": 64,
+   "flagged": 1.0,
+   "expected_check": [
+    "wrench"
+   ],
+   "expected_check_rate": 1.0,
+   "by_kind": {
+    "wrench/ft_stall_ms": 1.0,
+    "wrench/ft_stall_pct": 1.0,
+    "lag/lag_vs_dataset_ticks": 0.0625
+   },
+   "log_level": {
+    "flagged": 0.561,
+    "expected_kind": null,
+    "expected_kind_rate": null,
+    "by_kind": {
+     "lag_shift_ticks": 0.554,
+     "ft_offset_shift": 0.011
+    },
+    "batch": 64
+   }
+  },
+  "ft_stale_0.75": {
+   "episodes": 64,
+   "flagged": 1.0,
+   "expected_check": [
+    "wrench"
+   ],
+   "expected_check_rate": 1.0,
+   "by_kind": {
+    "wrench/ft_stall_ms": 1.0,
+    "wrench/ft_stall_pct": 1.0,
+    "lag/lag_vs_dataset_ticks": 0.0625,
+    "lag/lag_range_ticks": 0.03125
+   },
+   "log_level": {
+    "flagged": 0.9995,
+    "expected_kind": null,
+    "expected_kind_rate": null,
+    "by_kind": {
+     "ft_offset_shift": 0.999,
+     "lag_shift_ticks": 0.1885
+    },
+    "batch": 64
+   }
+  },
+  "ft_stale_0.9": {
+   "episodes": 64,
+   "flagged": 1.0,
+   "expected_check": [
+    "wrench"
+   ],
+   "expected_check_rate": 1.0,
+   "by_kind": {
+    "wrench/ft_stall_ms": 1.0,
+    "wrench/ft_stall_pct": 1.0
+   },
+   "log_level": {
+    "flagged": 0.9995,
+    "expected_kind": null,
+    "expected_kind_rate": null,
+    "by_kind": {
+     "lag_shift_ticks": 0.5835,
+     "ft_offset_shift": 0.9985
+    },
+    "batch": 64
+   }
+  },
+  "pose_lag_1": {
+   "episodes": 64,
+   "flagged": 0.15625,
+   "expected_check": [
+    "lag"
+   ],
+   "expected_check_rate": 0.15625,
+   "by_kind": {
+    "lag/lag_vs_dataset_ticks": 0.109375,
+    "lag/lag_ms": 0.03125,
+    "lag/lag_range_ticks": 0.015625
+   },
+   "log_level": {
+    "flagged": 1.0,
+    "expected_kind": "lag_shift_ticks",
+    "expected_kind_rate": 1.0,
+    "by_kind": {
+     "lag_shift_ticks": 1.0
+    },
+    "batch": 64
+   }
+  },
+  "pose_lag_2": {
+   "episodes": 64,
+   "flagged": 0.15625,
+   "expected_check": [
+    "lag"
+   ],
+   "expected_check_rate": 0.15625,
+   "by_kind": {
+    "lag/lag_ms": 0.078125,
+    "lag/lag_vs_dataset_ticks": 0.046875,
+    "lag/lag_range_ticks": 0.03125
+   },
+   "log_level": {
+    "flagged": 1.0,
+    "expected_kind": "lag_shift_ticks",
+    "expected_kind_rate": 1.0,
+    "by_kind": {
+     "lag_shift_ticks": 1.0
+    },
+    "batch": 64
+   }
+  },
+  "pose_lag_4": {
+   "episodes": 64,
+   "flagged": 0.171875,
+   "expected_check": [
+    "lag"
+   ],
+   "expected_check_rate": 0.171875,
+   "by_kind": {
+    "lag/lag_ms": 0.125,
+    "lag/lag_vs_dataset_ticks": 0.046875
+   },
+   "log_level": {
+    "flagged": 1.0,
+    "expected_kind": "lag_shift_ticks",
+    "expected_kind_rate": 1.0,
+    "by_kind": {
+     "lag_shift_ticks": 1.0
+    },
+    "batch": 64
+   }
+  },
+  "pose_lag_8": {
+   "episodes": 64,
+   "flagged": 0.140625,
+   "expected_check": [
+    "lag"
+   ],
+   "expected_check_rate": 0.140625,
+   "by_kind": {
+    "lag/lag_ms": 0.140625,
+    "lag/lag_vs_dataset_ticks": 0.109375
+   },
+   "log_level": {
+    "flagged": 0.9325,
+    "expected_kind": "lag_shift_ticks",
+    "expected_kind_rate": 0.9325,
+    "by_kind": {
+     "lag_shift_ticks": 0.9325
+    },
+    "batch": 64
+   }
+  }
+ }
+}

@@ -1,0 +1,3 @@
+# The connector, trained with the same faults as the peg.
+base: train_aware.yaml
+task: connector

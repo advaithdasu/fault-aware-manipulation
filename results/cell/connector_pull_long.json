@@ -1,0 +1,409 @@
+{
+ "rules": [
+  {
+   "setting": "clean",
+   "label": "clean",
+   "rule": "10 s",
+   "n": 3072,
+   "n_failed": 116,
+   "good": 0.8889973958333334,
+   "bad": 0.017578125,
+   "seconds": 6.651540798611111,
+   "recovery": 0.28448275862068967
+  },
+  {
+   "setting": "clean",
+   "label": "clean",
+   "rule": "+2.5 s after a failed pull",
+   "n": 3072,
+   "n_failed": 116,
+   "good": 0.8955078125,
+   "bad": 0.017903645833333332,
+   "seconds": 6.706532118055556,
+   "recovery": 0.45689655172413796
+  },
+  {
+   "setting": "clean",
+   "label": "clean",
+   "rule": "+5 s after a failed pull",
+   "n": 3072,
+   "n_failed": 116,
+   "good": 0.8977864583333334,
+   "bad": 0.019205729166666668,
+   "seconds": 6.747699652777778,
+   "recovery": 0.5172413793103449
+  },
+  {
+   "setting": "clean",
+   "label": "clean",
+   "rule": "+10 s after a failed pull",
+   "n": 3072,
+   "n_failed": 116,
+   "good": 0.9007161458333334,
+   "bad": 0.020182291666666668,
+   "seconds": 6.806119791666666,
+   "recovery": 0.5948275862068966
+  },
+  {
+   "setting": "clean",
+   "label": "clean",
+   "rule": "20 s for every cycle",
+   "n": 3072,
+   "n_failed": 116,
+   "good": 0.9524739583333334,
+   "bad": 0.022786458333333332,
+   "seconds": 7.152322048611111,
+   "recovery": 0.5948275862068966
+  },
+  {
+   "setting": "act_lag_2",
+   "label": "command latency, 2 ticks",
+   "rule": "10 s",
+   "n": 3072,
+   "n_failed": 147,
+   "good": 0.7815755208333334,
+   "bad": 0.016927083333333332,
+   "seconds": 7.758224826388887,
+   "recovery": 0.14965986394557823
+  },
+  {
+   "setting": "act_lag_2",
+   "label": "command latency, 2 ticks",
+   "rule": "+2.5 s after a failed pull",
+   "n": 3072,
+   "n_failed": 147,
+   "good": 0.7890625,
+   "bad": 0.017903645833333332,
+   "seconds": 7.851236979166667,
+   "recovery": 0.30612244897959184
+  },
+  {
+   "setting": "act_lag_2",
+   "label": "command latency, 2 ticks",
+   "rule": "+5 s after a failed pull",
+   "n": 3072,
+   "n_failed": 147,
+   "good": 0.7962239583333334,
+   "bad": 0.019205729166666668,
+   "seconds": 7.927083333333333,
+   "recovery": 0.4557823129251701
+  },
+  {
+   "setting": "act_lag_2",
+   "label": "command latency, 2 ticks",
+   "rule": "+10 s after a failed pull",
+   "n": 3072,
+   "n_failed": 147,
+   "good": 0.8020833333333334,
+   "bad": 0.0205078125,
+   "seconds": 8.018967013888888,
+   "recovery": 0.5782312925170068
+  },
+  {
+   "setting": "act_lag_2",
+   "label": "command latency, 2 ticks",
+   "rule": "20 s for every cycle",
+   "n": 3072,
+   "n_failed": 147,
+   "good": 0.9231770833333334,
+   "bad": 0.028645833333333332,
+   "seconds": 8.82228732638889,
+   "recovery": 0.5782312925170068
+  },
+  {
+   "setting": "act_lag_4",
+   "label": "command latency, 4 ticks",
+   "rule": "10 s",
+   "n": 3072,
+   "n_failed": 148,
+   "good": 0.4739583333333333,
+   "bad": 0.015950520833333332,
+   "seconds": 8.98947482638889,
+   "recovery": 0.033783783783783786
+  },
+  {
+   "setting": "act_lag_4",
+   "label": "command latency, 4 ticks",
+   "rule": "+2.5 s after a failed pull",
+   "n": 3072,
+   "n_failed": 148,
+   "good": 0.4775390625,
+   "bad": 0.015950520833333332,
+   "seconds": 9.098437500000001,
+   "recovery": 0.10810810810810811
+  },
+  {
+   "setting": "act_lag_4",
+   "label": "command latency, 4 ticks",
+   "rule": "+5 s after a failed pull",
+   "n": 3072,
+   "n_failed": 148,
+   "good": 0.4817708333333333,
+   "bad": 0.017903645833333332,
+   "seconds": 9.202669270833333,
+   "recovery": 0.19594594594594594
+  },
+  {
+   "setting": "act_lag_4",
+   "label": "command latency, 4 ticks",
+   "rule": "+10 s after a failed pull",
+   "n": 3072,
+   "n_failed": 148,
+   "good": 0.4869791666666667,
+   "bad": 0.018880208333333332,
+   "seconds": 9.37029079861111,
+   "recovery": 0.30405405405405406
+  },
+  {
+   "setting": "act_lag_4",
+   "label": "command latency, 4 ticks",
+   "rule": "20 s for every cycle",
+   "n": 3072,
+   "n_failed": 148,
+   "good": 0.7298177083333334,
+   "bad": 0.03515625,
+   "seconds": 12.579448784722222,
+   "recovery": 0.30405405405405406
+  },
+  {
+   "setting": "ft_offset_3",
+   "label": "F/T not re-tared, 3 N",
+   "rule": "10 s",
+   "n": 3072,
+   "n_failed": 199,
+   "good": 0.6591796875,
+   "bad": 0.025390625,
+   "seconds": 7.739605034722222,
+   "recovery": 0.1306532663316583
+  },
+  {
+   "setting": "ft_offset_3",
+   "label": "F/T not re-tared, 3 N",
+   "rule": "+2.5 s after a failed pull",
+   "n": 3072,
+   "n_failed": 199,
+   "good": 0.6653645833333334,
+   "bad": 0.027669270833333332,
+   "seconds": 7.866775173611111,
+   "recovery": 0.22613065326633167
+  },
+  {
+   "setting": "ft_offset_3",
+   "label": "F/T not re-tared, 3 N",
+   "rule": "+5 s after a failed pull",
+   "n": 3072,
+   "n_failed": 199,
+   "good": 0.6705729166666666,
+   "bad": 0.028645833333333332,
+   "seconds": 7.9784071180555545,
+   "recovery": 0.3065326633165829
+  },
+  {
+   "setting": "ft_offset_3",
+   "label": "F/T not re-tared, 3 N",
+   "rule": "+10 s after a failed pull",
+   "n": 3072,
+   "n_failed": 199,
+   "good": 0.6783854166666666,
+   "bad": 0.028645833333333332,
+   "seconds": 8.154665798611111,
+   "recovery": 0.4271356783919598
+  },
+  {
+   "setting": "ft_offset_3",
+   "label": "F/T not re-tared, 3 N",
+   "rule": "20 s for every cycle",
+   "n": 3072,
+   "n_failed": 199,
+   "good": 0.7994791666666666,
+   "bad": 0.041666666666666664,
+   "seconds": 10.031184895833333,
+   "recovery": 0.4271356783919598
+  },
+  {
+   "setting": "pose_lag_4",
+   "label": "pose-estimate lag, 4 ticks",
+   "rule": "10 s",
+   "n": 3072,
+   "n_failed": 143,
+   "good": 0.7789713541666666,
+   "bad": 0.013671875,
+   "seconds": 7.968250868055556,
+   "recovery": 0.1258741258741259
+  },
+  {
+   "setting": "pose_lag_4",
+   "label": "pose-estimate lag, 4 ticks",
+   "rule": "+2.5 s after a failed pull",
+   "n": 3072,
+   "n_failed": 143,
+   "good": 0.787109375,
+   "bad": 0.015299479166666666,
+   "seconds": 8.063932291666667,
+   "recovery": 0.3006993006993007
+  },
+  {
+   "setting": "pose_lag_4",
+   "label": "pose-estimate lag, 4 ticks",
+   "rule": "+5 s after a failed pull",
+   "n": 3072,
+   "n_failed": 143,
+   "good": 0.7965494791666666,
+   "bad": 0.016276041666666668,
+   "seconds": 8.137369791666666,
+   "recovery": 0.5034965034965035
+  },
+  {
+   "setting": "pose_lag_4",
+   "label": "pose-estimate lag, 4 ticks",
+   "rule": "+10 s after a failed pull",
+   "n": 3072,
+   "n_failed": 143,
+   "good": 0.8050130208333334,
+   "bad": 0.0185546875,
+   "seconds": 8.212782118055555,
+   "recovery": 0.6853146853146853
+  },
+  {
+   "setting": "pose_lag_4",
+   "label": "pose-estimate lag, 4 ticks",
+   "rule": "20 s for every cycle",
+   "n": 3072,
+   "n_failed": 143,
+   "good": 0.935546875,
+   "bad": 0.024739583333333332,
+   "seconds": 9.0044921875,
+   "recovery": 0.6853146853146853
+  },
+  {
+   "setting": "all",
+   "label": "all five",
+   "rule": "10 s",
+   "n": 15360,
+   "n_failed": 753,
+   "good": 0.7165364583333333,
+   "bad": 0.017903645833333332,
+   "seconds": 7.821419270833333,
+   "recovery": 0.13811420982735723
+  },
+  {
+   "setting": "all",
+   "label": "all five",
+   "rule": "+2.5 s after a failed pull",
+   "n": 15360,
+   "n_failed": 753,
+   "good": 0.7229166666666667,
+   "bad": 0.0189453125,
+   "seconds": 7.9173828125000005,
+   "recovery": 0.2682602921646746
+  },
+  {
+   "setting": "all",
+   "label": "all five",
+   "rule": "+5 s after a failed pull",
+   "n": 15360,
+   "n_failed": 753,
+   "good": 0.7285807291666667,
+   "bad": 0.020247395833333334,
+   "seconds": 7.998645833333333,
+   "recovery": 0.3837981407702523
+  },
+  {
+   "setting": "all",
+   "label": "all five",
+   "rule": "+10 s after a failed pull",
+   "n": 15360,
+   "n_failed": 753,
+   "good": 0.7346354166666667,
+   "bad": 0.021354166666666667,
+   "seconds": 8.112565104166666,
+   "recovery": 0.5073041168658698
+  },
+  {
+   "setting": "all",
+   "label": "all five",
+   "rule": "20 s for every cycle",
+   "n": 15360,
+   "n_failed": 753,
+   "good": 0.8680989583333333,
+   "bad": 0.030598958333333332,
+   "seconds": 9.517947048611111,
+   "recovery": 0.5073041168658698
+  }
+ ],
+ "gains": {
+  "+2.5 s after a failed pull": {
+   "recovery": [
+    13.014608233731739,
+    9.853778223213949,
+    16.609212802768166
+   ],
+   "good": [
+    0.6380208333333334,
+    0.44921874999999994,
+    0.8658854166666667
+   ],
+   "bad": [
+    0.10416666666666667,
+    0.0390625,
+    0.18229166666666666
+   ]
+  },
+  "+5 s after a failed pull": {
+   "recovery": [
+    24.568393094289508,
+    18.778500698039313,
+    31.28578001752848
+   ],
+   "good": [
+    1.2044270833333335,
+    0.8919270833333333,
+    1.5690104166666667
+   ],
+   "bad": [
+    0.234375,
+    0.10416666666666667,
+    0.390625
+   ]
+  },
+  "+10 s after a failed pull": {
+   "recovery": [
+    36.918990703851264,
+    30.024193548387096,
+    45.33876676894722
+   ],
+   "good": [
+    1.8098958333333335,
+    1.4583333333333333,
+    2.213541666666667
+   ],
+   "bad": [
+    0.3450520833333333,
+    0.18229166666666666,
+    0.546875
+   ]
+  },
+  "20 s for every cycle": {
+   "recovery": [
+    36.918990703851264,
+    30.024193548387096,
+    45.33876676894722
+   ],
+   "good": [
+    15.156249999999998,
+    13.508789062500002,
+    16.69921875
+   ],
+   "bad": [
+    1.26953125,
+    0.8268229166666666,
+    1.6927083333333333
+   ]
+  }
+ },
+ "recovery_gain_by_seed": {
+  "0": 37.37024221453287,
+  "1": 30.82706766917293,
+  "2": 44.44444444444444
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "ckpt": "runs/cell/gear_stock_s2/ckpt_200.pt",
+ "task": "gear",
+ "num_envs": 1024,
+ "eval_seed": 777,
+ "stochastic": false,
+ "home": true,
+ "episode_s": null,
+ "search": null,
+ "train_faults": null,
+ "settings": {
+  "clean": {
+   "fault": null,
+   "level": 0.0,
+   "faults": {},
+   "n": 1024,
+   "success": 0.955078125,
+   "ticks_to_insert": 75.59346271705822,
+   "peak_force_mean": 14.817212104797363,
+   "peak_force_p95": 21.465309143066406,
+   "declared@0.5": 0.9990234375,
+   "precision@0.5": 0.7517106549364614,
+   "false_done@0.5": 0.248046875,
+   "declared@0.7": 0.998046875,
+   "precision@0.7": 0.8434442270058709,
+   "false_done@0.7": 0.15625,
+   "declared@0.9": 0.99609375,
+   "precision@0.9": 0.8970588235294118,
+   "false_done@0.9": 0.1025390625
+  }
+ },
+ "provenance": {
+  "git_sha": "24a1548",
+  "git_dirty": null,
+  "python": "3.12.16",
+  "platform": "Linux-5.15.0-97-generic-x86_64-with-glibc2.35",
+  "packages": {
+   "numpy": "2.3.1",
+   "pandas": "3.1.1",
+   "pyarrow": "26.0.1",
+   "torch": "2.11.0+cu128",
+   "lerobot": "0.7.0",
+   "rsl-rl-lib": "5.5.1",
+   "isaaclab": "3.0.0",
+   "isaacsim": "6.2.0.0",
+   "av": "15.1.0"
+  },
+  "gpus": [
+   "0, NVIDIA RTX A5000, 550.54.14, 24564 MiB",
+   "1, NVIDIA RTX A5000, 550.54.14, 24564 MiB"
+  ],
+  "cuda_visible_devices": null
+ }
+}

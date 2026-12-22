@@ -1,0 +1,46 @@
+# PPO for FORGE peg insertion on rsl_rl. Settings follow FORGE's rl_games config
+# (isaaclab_tasks/contrib/forge/agents/rl_games_ppo_cfg.yaml) where rsl_rl has an equivalent.
+# The other train_*.yaml files start from this one (`base:`) and list what they change.
+task: peg
+num_envs: 1024
+iterations: 200                   # training success levels off near 97% by about 70
+save_every: 25
+faults: null
+
+rsl_rl:
+  num_steps_per_env: 64
+  save_interval: 1000000          # checkpoints are saved by study.cell.train
+  check_for_nan: true
+  obs_groups: {actor: [policy], critic: [critic]}
+  logger: {class_name: "study.residual:JsonlWriter"}
+  algorithm:
+    class_name: PPO
+    num_learning_epochs: 4
+    num_mini_batches: 32
+    clip_param: 0.2
+    gamma: 0.995
+    lam: 0.95
+    value_loss_coef: 2.0
+    use_clipped_value_loss: false   # rsl_rl clips in raw return units, far too small here
+    entropy_coef: 0.0
+    learning_rate: 1.0e-4
+    max_grad_norm: 1.0
+    schedule: fixed                 # the adaptive schedule blew up
+    desired_kl: 0.008
+  actor:
+    class_name: RNNModel
+    rnn_type: lstm
+    rnn_hidden_dim: 1024
+    rnn_num_layers: 2
+    hidden_dims: [512, 128, 64]
+    activation: elu
+    obs_normalization: true
+    distribution_cfg: {class_name: GaussianDistribution, init_std: 1.0, std_type: log}
+  critic:
+    class_name: RNNModel
+    rnn_type: lstm
+    rnn_hidden_dim: 1024
+    rnn_num_layers: 2
+    hidden_dims: [512, 128, 64]
+    activation: elu
+    obs_normalization: true

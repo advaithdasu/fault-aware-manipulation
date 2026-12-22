@@ -1,0 +1,15 @@
+{
+ "episodes": 1000,
+ "rows": 280964,
+ "seconds": 9.34,
+ "jobs": 1,
+ "video": false,
+ "machine": "macOS-27.2.1-arm64-arm-64bit",
+ "processor": "arm",
+ "verdicts": {
+  "clean": 984,
+  "trim": 15,
+  "check": 1,
+  "problem": 0
+ }
+}

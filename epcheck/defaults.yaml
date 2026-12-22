@@ -1,0 +1,111 @@
+# Default epcheck thresholds.
+# Each check has detection parameters and a `severity` table. A finding of a listed kind
+# becomes `warn` or `critical` when its value reaches that number; unlisted kinds stay `info`.
+# These are generic starting points, not calibrated for any particular robot.
+
+timing:
+  gap_factor: 1.5            # a step longer than this times the median step is a gap
+  severity:
+    dropped_ticks: {warn: 1, critical: 10}
+    dropped_pct: {warn: 1, critical: 5}
+    non_monotonic: {critical: 1}
+    duplicate_time: {warn: 1, critical: 5}
+    jitter_pct: {warn: 10, critical: 25}
+
+sync:
+  edge_fraction: 0.25        # drift = median age in the last quarter minus the first quarter
+  severity:
+    age_ms: {warn: 100, critical: 250}
+    future_sample_ms: {warn: 1, critical: 10}
+    drift_ms: {warn: 30, critical: 100}
+    spread_ms: {warn: 25, critical: 60}
+    pts_drift_ms: {warn: 30, critical: 100}
+
+stale:
+  normal_quantile: 0.9       # a stream's usual repeat length is this quantile of its run lengths
+  min_excess_ticks: 2
+  video_eps: 0.01            # mean abs change (0-255) below which two thumbnails count as identical
+  video_motion: 0.004        # median robot motion during the stall must exceed this (share of range per tick)
+  severity:
+    stall_ms: {warn: 90, critical: 500}
+    stall_pct: {warn: 2, critical: 10}
+    video_stall_ms: {warn: 90, critical: 500}
+
+frozen:
+  min_ticks: 8
+  min_s: 0.4
+  skip_constant_frac: 0.9
+  min_distinct: 8
+  moving_eps: 0.0005         # mean per-tick change, as a share of the dataset range, that counts as moving
+  min_others_moving: 0.5     # share of the other channels that must be moving during the hold
+  catchup_factor: 3          # the step out of the hold must be this many times the usual moving step
+  ignore_channels: [gripper, finger]   # grippers hold a grasp and then snap open; that is not a fault
+  ignore_groups: [effort, current, torque, force, wrench, velocity, vel, environment_state]   # objects rest, then get knocked
+  allow_zero_delta_holds: true   # a delta command held at exactly 0 means "don't move on this axis"
+  limit_tol: 0.01            # holds this close to a channel's dataset-wide min/max (share of range) are ignored
+  severity:
+    frozen_ms: {warn: 400, critical: 1500}
+
+jumps:
+  mad_factor: 10             # on the unexplained part of the step, see checks/jumps.py
+  range_frac: 0.15           # share of the channel's dataset-wide range
+  unexplained_frac: 0.75
+  min_distinct: 8
+  ignore_channels: [gripper, finger]   # substrings; binary grippers open and close within a tick or two
+  ignore_groups: [effort, current, torque, force, wrench, velocity, vel, environment_state]   # spiky by nature, or objects struck on contact
+  skip_delta_actions: true   # velocity/delta commands step legitimately
+  severity:
+    jump_pct_range: {warn: 15, critical: 40}
+    angle_wrap: {warn: 1}
+
+lag:
+  window_s: 4.0
+  step_s: 2.0
+  min_window_ticks: 40
+  max_lag_s: 1.0
+  max_lag_ticks: 30
+  min_corr: 0.3
+  window_min_corr: 0.8       # windows with a weaker peak (near-still stretches, contact) are left out of the range
+  pair_min_corr: 0.6         # an action/state pair must correlate this well across the dataset to be used
+  min_distinct: 8
+  min_ticks: 0               # median lag below this many ticks means state moves before the command
+  severity:
+    lag_below_min_ticks: {warn: 0.5, critical: 2}
+    lag_ms: {warn: 250, critical: 600}
+    lag_range_ticks: {warn: 3, critical: 6}
+    lag_vs_dataset_ticks: {warn: 1.0, critical: 3}
+
+idle:
+  motion_eps: 0.002          # per-tick change below this share of the channel's dataset range
+  min_s: 0.5
+  severity:
+    idle_total_pct: {warn: 25}
+
+missing:
+  severity:
+    nonfinite_time: {critical: 1}
+    nonfinite_action: {critical: 1}
+    nonfinite_state: {warn: 1, critical: 10}
+    nonfinite_capture: {warn: 1}
+    row_count_mismatch: {critical: 1}
+    missing_frames: {warn: 1, critical: 10}
+    extra_frames: {warn: 1}
+    video_file_missing: {critical: 1}
+
+wrench:
+  groups: [force, wrench, ft_]   # group names containing any of these are treated as F/T readings
+  axes: 3                    # check the first 3 channels (force); torque often comes from the same packet
+  unit: N
+  rest_window_s: 0.5         # the first this-many seconds of an episode should read close to zero
+  severity:
+    ft_stall_pct: {warn: 2, critical: 10}
+    ft_stall_ms: {warn: 150, critical: 500}
+    ft_rest_offset: {warn: 2, critical: 5}
+
+baseline:                    # whole-log comparison against known-good runs; off until `reference` is set
+  min_episodes: 10
+  batch: 64                  # `calibrate --clean` sizes the tolerances for logs of this many episodes
+  reference: {}              # e.g. {lag_median_ticks: -0.5, ft_rest_offset_median: 0.8}, from `calibrate --clean`
+  severity:
+    lag_shift_ticks: {warn: 1.0, critical: 2.0}
+    ft_offset_shift: {warn: 0.5, critical: 1.5}

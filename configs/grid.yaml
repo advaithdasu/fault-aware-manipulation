@@ -1,0 +1,30 @@
+# Experiment grid. Level 0 of every defect is the same dataset, so one shared control is trained.
+clean_state: data/clean_state
+clean_vision: data/clean_vision
+inject_seed: 20251
+eval_seed: 777
+eval_envs: 100
+harm_min_drop: 10          # points of success rate; fixed before any results were seen
+
+tier1:
+  seeds: [0, 1, 2]
+  config: configs/train_state.yaml
+  defects:
+    D1: [1, 2, 3, 4]
+    D2: [0.0025, 0.005, 0.01, 0.02, 0.05]
+    D3: [0.05, 0.1, 0.2, 0.4]
+    D4: [0.5, 1.0, 1.5, 2.0]
+  partial:                 # "30% of episodes affected" variant, for the two strongest defects after the pilot
+    fraction: 0.3
+    defects: [D1, D2]
+
+camera:                    # injected and scanned for epcheck's recall; no policy is trained on these
+  defects:
+    D5: [1, 2, 4, 8]
+    D6: [0.02, 0.05, 0.10, 0.20]
+    D7: [2, 4, 8]
+
+rl:                        # Tier 2: PPO residual on frozen Tier 1 pilot policies (runs/t1/<base>/policy.pt)
+  seeds: [0, 1]
+  config: configs/train_rl.yaml
+  bases: [control_s0, D1_1_f1_s0, D2_0.01_f1_s0, D4_1_f1_s0, D1_4_f1_s0, D2_0.05_f1_s0]

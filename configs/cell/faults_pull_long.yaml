@@ -1,0 +1,6 @@
+# Five settings for the longer connector cycles. Same eval layouts as faults.yaml.
+eval_seed: 777
+levels:
+  act_lag: [2, 4]
+  ft_offset: [3]
+  pose_lag: [4]

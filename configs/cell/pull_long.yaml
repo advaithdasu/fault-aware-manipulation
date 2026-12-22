@@ -1,0 +1,9 @@
+# The connector pull test of pull.yaml with 20 s to start pulls instead of 10.
+# Run with evaluate.py --episode-s 21.2; shorter deadlines are scored offline from the traces.
+threshold: 0.9
+ticks: 15
+lift: 0.02
+max_rise: 0.003
+cooldown: 10
+tries: 3
+last_start: 299

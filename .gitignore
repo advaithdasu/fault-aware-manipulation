@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+/data/
+/runs/
+/outputs/
+.DS_Store
+.gstack/
+.revision
+/results/scan/*
+!/results/scan/sample.json
+# per-tick traces, too big to commit
+/results/cell/seat/*.npz
+/results/cell/connector_dev/*.npz

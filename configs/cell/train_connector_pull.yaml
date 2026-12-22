@@ -1,0 +1,11 @@
+# Fine-tune a fault-aware connector policy with the pull test running.
+# Run with --init runs/cell/connector_aware_s<seed>/ckpt_200.pt
+base: train_connector_aware.yaml
+iterations: 100
+episode_s: 11.2                 # long enough for the last pull to finish
+pull: configs/cell/pull.yaml
+pull_reward:
+  bonus: 20.0                   # a latched plug earns about 3 per tick
+  fail_cost: 5.0
+rsl_rl:
+  obs_groups: {actor: [policy, pull], critic: [critic, pull, latch]}

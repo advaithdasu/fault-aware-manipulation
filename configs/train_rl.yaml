@@ -1,0 +1,43 @@
+# Tier 2: PPO residual on a frozen Tier 1 policy. Same settings for every base policy.
+num_envs: 1024
+updates_per_checkpoint: 25
+checkpoints: 8                 # 200 PPO updates after the warm-up
+critic_warmup_updates: 25      # value function only, actor frozen
+residual_scale: 0.15           # max correction per arm dim, in units of the data's action std (0.5 in pilots 1-2)
+reward:
+  shaping: false               # stage shaping on/off; on in pilots 1-2
+  bonus: 1.0                   # paid when the env's success term fires (4.0 with shaping)
+  lift: 0.03                   # m above the cube's start height
+  xy_tol: 0.02                 # m, top cube centred on the one below
+  z_tol: 0.01                  # m, from one cube size above the one below
+
+rsl_rl:                        # passed to rsl_rl's OnPolicyRunner (rsl-rl-lib 5.5.1)
+  num_steps_per_env: 64         # 32 in pilots 1-2
+  save_interval: 1000000       # checkpoints are saved by study.train_rl instead
+  check_for_nan: true
+  obs_groups: {actor: [policy], critic: [policy]}
+  logger: {class_name: "study.residual:JsonlWriter"}
+  algorithm:
+    class_name: PPO
+    num_learning_epochs: 5
+    num_mini_batches: 4
+    clip_param: 0.2
+    gamma: 0.995
+    lam: 0.95
+    value_loss_coef: 1.0
+    entropy_coef: 0.0
+    learning_rate: 1.0e-4
+    max_grad_norm: 1.0
+    schedule: fixed              # "adaptive" raised it to 5e-3 in the pilot, while the zero-init residual's KL was tiny
+    desired_kl: 0.01
+  actor:
+    class_name: "study.residual:ResidualActor"
+    hidden_dims: [256, 256, 256]
+    activation: elu
+    obs_normalization: true
+    distribution_cfg: {class_name: GaussianDistribution, init_std: 0.3, std_type: log}
+  critic:
+    class_name: MLPModel
+    hidden_dims: [256, 256, 256]
+    activation: elu
+    obs_normalization: true

@@ -1,0 +1,3 @@
+# train_fixture.yaml with 20 s episodes instead of 10 s.
+base: train_fixture.yaml
+episode_s: 20.0

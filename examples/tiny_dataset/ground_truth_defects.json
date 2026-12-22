@@ -1,0 +1,136 @@
+{
+ "3": {
+  "defect": "D2",
+  "name": "dropped_ticks",
+  "level": 0.05,
+  "events": [
+   {
+    "type": "dropped_ticks",
+    "start": 9,
+    "length": 2,
+    "t": 0.3
+   },
+   {
+    "type": "dropped_ticks",
+    "start": 20,
+    "length": 1,
+    "t": 0.6666666666666666
+   },
+   {
+    "type": "dropped_ticks",
+    "start": 32,
+    "length": 2,
+    "t": 1.0666666666666667
+   },
+   {
+    "type": "dropped_ticks",
+    "start": 36,
+    "length": 1,
+    "t": 1.2
+   },
+   {
+    "type": "dropped_ticks",
+    "start": 47,
+    "length": 3,
+    "t": 1.5666666666666667
+   },
+   {
+    "type": "dropped_ticks",
+    "start": 53,
+    "length": 1,
+    "t": 1.7666666666666666
+   }
+  ]
+ },
+ "5": {
+  "defect": "D3",
+  "name": "frozen_state",
+  "level": 0.1,
+  "events": [
+   {
+    "type": "frozen_state",
+    "start": 161,
+    "length": 29,
+    "joints": [
+     5
+    ],
+    "t": 5.366666666666666
+   }
+  ]
+ },
+ "7": {
+  "defect": "D6",
+  "name": "stale_camera",
+  "level": 0.15,
+  "events": [
+   {
+    "type": "stale_camera",
+    "camera": "front",
+    "start": 107,
+    "length": 29,
+    "t": 3.566666666666667
+   },
+   {
+    "type": "stale_camera",
+    "camera": "front",
+    "start": 159,
+    "length": 22,
+    "t": 5.3
+   },
+   {
+    "type": "stale_camera",
+    "camera": "wrist",
+    "start": 39,
+    "length": 26,
+    "t": 1.3
+   },
+   {
+    "type": "stale_camera",
+    "camera": "wrist",
+    "start": 140,
+    "length": 19,
+    "t": 4.666666666666667
+   }
+  ]
+ },
+ "9": {
+  "defect": "D5",
+  "name": "camera_lag",
+  "level": 4,
+  "events": [
+   {
+    "type": "camera_lag",
+    "k": 4
+   }
+  ]
+ },
+ "11": {
+  "defect": "D1",
+  "name": "action_latency",
+  "level": 3,
+  "events": [
+   {
+    "type": "action_latency",
+    "k": 3,
+    "rows_trimmed": 3
+   }
+  ]
+ },
+ "13": {
+  "defect": "D7",
+  "name": "camera_drift",
+  "level": 6,
+  "events": [
+   {
+    "type": "camera_drift",
+    "total_ticks": 6.0
+   }
+  ]
+ },
+ "14": {
+  "defect": null,
+  "name": "idle_lead",
+  "level": 1.5,
+  "events": []
+ }
+}

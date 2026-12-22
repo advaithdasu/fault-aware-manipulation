@@ -1,0 +1,24 @@
+{
+ "clean_state": {
+  "scan": "results/scan/clean_state.json",
+  "episodes": 500,
+  "verdicts": {
+   "clean": 495,
+   "trim": 0,
+   "check": 4,
+   "problem": 1
+  },
+  "flagged_findings": {
+   "lag/lag_range_ticks/warn": 4,
+   "lag/lag_range_ticks/critical": 1
+  },
+  "epcheck_version": "0.1.0",
+  "lag_ticks_percentiles": {
+   "p1": 1.087,
+   "p5": 1.118,
+   "p50": 1.178,
+   "p95": 1.239,
+   "p99": 1.273
+  }
+ }
+}

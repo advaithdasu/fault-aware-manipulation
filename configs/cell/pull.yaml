@@ -1,0 +1,9 @@
+# Connector pull test (study/cell/pull.py). Distances in m; ticks are policy ticks (15 Hz).
+# Run with evaluate.py --episode-s 11.2: the policy gets the usual 10 s, and a pull started by then can finish.
+threshold: 0.9
+ticks: 15
+lift: 0.02
+max_rise: 0.003
+cooldown: 10
+tries: 3
+last_start: 149

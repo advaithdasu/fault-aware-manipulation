@@ -1,0 +1,785 @@
+{
+ "tier": "1",
+ "harm_rule": "harmful = 95% CI of the drop excludes zero and the drop is at least 10 points",
+ "control": {
+  "rate": 0.88,
+  "seed_rates": [
+   0.84,
+   0.9,
+   0.9
+  ],
+  "seed_spread_points": 6.000000000000005
+ },
+ "rows": [
+  {
+   "name": "D1_1_f0.3",
+   "defect": "D1",
+   "level": 1.0,
+   "fraction": 0.3,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.84,
+    0.86,
+    0.84
+   ],
+   "rollouts": 300,
+   "successes": 254,
+   "rate": 0.8466666666666667,
+   "wilson_lo": 0.8015330360133669,
+   "wilson_hi": 0.8830341858548697,
+   "level_ms": 50.0,
+   "diff_points": -3.3333333333333326,
+   "diff_lo": -10.33333333333334,
+   "diff_hi": 3.3333333333333437,
+   "harmful": false
+  },
+  {
+   "name": "D1_1_f1",
+   "defect": "D1",
+   "level": 1.0,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.69,
+    0.6,
+    0.77
+   ],
+   "rollouts": 300,
+   "successes": 206,
+   "rate": 0.6866666666666666,
+   "wilson_lo": 0.6320966534895827,
+   "wilson_hi": 0.7365164659779293,
+   "level_ms": 50.0,
+   "diff_points": -19.333333333333336,
+   "diff_lo": -31.666666666666664,
+   "diff_hi": -7.333333333333336,
+   "harmful": true
+  },
+  {
+   "name": "D1_2_f0.3",
+   "defect": "D1",
+   "level": 2.0,
+   "fraction": 0.3,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "rollouts": 300,
+   "successes": 137,
+   "rate": 0.45666666666666667,
+   "wilson_lo": 0.40120190611211703,
+   "wilson_hi": 0.5132271911543533,
+   "level_ms": 100.0,
+   "diff_points": -42.333333333333336,
+   "diff_lo": -51.66666666666666,
+   "diff_hi": -32.99999999999999,
+   "harmful": true
+  },
+  {
+   "name": "D1_2_f1",
+   "defect": "D1",
+   "level": 2.0,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rollouts": 300,
+   "successes": 0,
+   "rate": 0.0,
+   "wilson_lo": 0.0,
+   "wilson_hi": 0.012643429997735661,
+   "level_ms": 100.0,
+   "diff_points": -88.0,
+   "diff_lo": -94.0,
+   "diff_hi": -81.0,
+   "harmful": true
+  },
+  {
+   "name": "D1_3_f0.3",
+   "defect": "D1",
+   "level": 3.0,
+   "fraction": 0.3,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.52,
+    0.42,
+    0.42
+   ],
+   "rollouts": 300,
+   "successes": 136,
+   "rate": 0.4533333333333333,
+   "wilson_lo": 0.3979441581242692,
+   "wilson_hi": 0.5099025620088528,
+   "level_ms": 150.0,
+   "diff_points": -42.66666666666667,
+   "diff_lo": -53.0,
+   "diff_hi": -32.32499999999996,
+   "harmful": true
+  },
+  {
+   "name": "D1_3_f1",
+   "defect": "D1",
+   "level": 3.0,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rollouts": 300,
+   "successes": 0,
+   "rate": 0.0,
+   "wilson_lo": 0.0,
+   "wilson_hi": 0.012643429997735661,
+   "level_ms": 150.0,
+   "diff_points": -88.0,
+   "diff_lo": -94.0,
+   "diff_hi": -81.0,
+   "harmful": true
+  },
+  {
+   "name": "D1_4_f0.3",
+   "defect": "D1",
+   "level": 4.0,
+   "fraction": 0.3,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.41,
+    0.42,
+    0.43
+   ],
+   "rollouts": 300,
+   "successes": 126,
+   "rate": 0.42,
+   "wilson_lo": 0.36550505469984274,
+   "wilson_hi": 0.47651789409979495,
+   "level_ms": 200.0,
+   "diff_points": -46.0,
+   "diff_lo": -55.333333333333336,
+   "diff_hi": -36.66666666666667,
+   "harmful": true
+  },
+  {
+   "name": "D1_4_f1",
+   "defect": "D1",
+   "level": 4.0,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rollouts": 300,
+   "successes": 0,
+   "rate": 0.0,
+   "wilson_lo": 0.0,
+   "wilson_hi": 0.012643429997735661,
+   "level_ms": 200.0,
+   "diff_points": -88.0,
+   "diff_lo": -94.0,
+   "diff_hi": -81.0,
+   "harmful": true
+  },
+  {
+   "name": "D1_8_f1",
+   "defect": "D1",
+   "level": 8.0,
+   "fraction": 1.0,
+   "seeds": [
+    0
+   ],
+   "seed_rates": [
+    0.0
+   ],
+   "rollouts": 100,
+   "successes": 0,
+   "rate": 0.0,
+   "wilson_lo": 0.0,
+   "wilson_hi": 0.03699480747600191,
+   "level_ms": 400.0,
+   "diff_points": -88.0,
+   "diff_lo": -93.66666666666667,
+   "diff_hi": -81.66666666666667,
+   "harmful": true
+  },
+  {
+   "name": "D2_0.0025_f0.3",
+   "defect": "D2",
+   "level": 0.0025,
+   "fraction": 0.3,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.79,
+    0.89,
+    0.89
+   ],
+   "rollouts": 300,
+   "successes": 257,
+   "rate": 0.8566666666666667,
+   "wilson_lo": 0.8124985303950185,
+   "wilson_hi": 0.8918158228732633,
+   "diff_points": -2.3333333333333317,
+   "diff_lo": -11.66666666666667,
+   "diff_hi": 5.666666666666664,
+   "harmful": false
+  },
+  {
+   "name": "D2_0.0025_f1",
+   "defect": "D2",
+   "level": 0.0025,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.86,
+    0.83,
+    0.93
+   ],
+   "rollouts": 300,
+   "successes": 262,
+   "rate": 0.8733333333333333,
+   "wilson_lo": 0.8309179640519985,
+   "wilson_hi": 0.9063082748830255,
+   "diff_points": -0.666666666666671,
+   "diff_lo": -8.999999999999996,
+   "diff_hi": 7.341666666666699,
+   "harmful": false
+  },
+  {
+   "name": "D2_0.005_f0.3",
+   "defect": "D2",
+   "level": 0.005,
+   "fraction": 0.3,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.9,
+    0.86,
+    0.88
+   ],
+   "rollouts": 300,
+   "successes": 264,
+   "rate": 0.88,
+   "wilson_lo": 0.8383413318338598,
+   "wilson_hi": 0.9120496613678611,
+   "diff_points": 0.0,
+   "diff_lo": -6.000000000000005,
+   "diff_hi": 6.999999999999995,
+   "harmful": false
+  },
+  {
+   "name": "D2_0.005_f1",
+   "defect": "D2",
+   "level": 0.005,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.88,
+    0.84,
+    0.85
+   ],
+   "rollouts": 300,
+   "successes": 257,
+   "rate": 0.8566666666666667,
+   "wilson_lo": 0.8124985303950185,
+   "wilson_hi": 0.8918158228732633,
+   "diff_points": -2.3333333333333317,
+   "diff_lo": -9.333333333333327,
+   "diff_hi": 4.333333333333334,
+   "harmful": false
+  },
+  {
+   "name": "D2_0.01_f0.3",
+   "defect": "D2",
+   "level": 0.01,
+   "fraction": 0.3,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.9,
+    0.9,
+    0.88
+   ],
+   "rollouts": 300,
+   "successes": 268,
+   "rate": 0.8933333333333333,
+   "wilson_lo": 0.8532958822657974,
+   "wilson_hi": 0.9234246194693172,
+   "diff_points": 1.3333333333333308,
+   "diff_lo": -5.999999999999995,
+   "diff_hi": 8.333333333333325,
+   "harmful": false
+  },
+  {
+   "name": "D2_0.01_f1",
+   "defect": "D2",
+   "level": 0.01,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.61,
+    0.69,
+    0.79
+   ],
+   "rollouts": 300,
+   "successes": 209,
+   "rate": 0.6966666666666667,
+   "wilson_lo": 0.6424305301606226,
+   "wilson_hi": 0.7459297207069346,
+   "diff_points": -18.333333333333336,
+   "diff_lo": -29.666666666666664,
+   "diff_hi": -7.333333333333325,
+   "harmful": true
+  },
+  {
+   "name": "D2_0.02_f0.3",
+   "defect": "D2",
+   "level": 0.02,
+   "fraction": 0.3,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.9,
+    0.88,
+    0.86
+   ],
+   "rollouts": 300,
+   "successes": 264,
+   "rate": 0.88,
+   "wilson_lo": 0.8383413318338598,
+   "wilson_hi": 0.9120496613678611,
+   "diff_points": 0.0,
+   "diff_lo": -6.333333333333336,
+   "diff_hi": 6.666666666666677,
+   "harmful": false
+  },
+  {
+   "name": "D2_0.02_f1",
+   "defect": "D2",
+   "level": 0.02,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.17,
+    0.2,
+    0.12
+   ],
+   "rollouts": 300,
+   "successes": 49,
+   "rate": 0.16333333333333333,
+   "wilson_lo": 0.12580582169498175,
+   "wilson_hi": 0.2093740878368269,
+   "diff_points": -71.66666666666667,
+   "diff_lo": -81.0,
+   "diff_hi": -61.66666666666667,
+   "harmful": true
+  },
+  {
+   "name": "D2_0.05_f0.3",
+   "defect": "D2",
+   "level": 0.05,
+   "fraction": 0.3,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.87,
+    0.88,
+    0.91
+   ],
+   "rollouts": 300,
+   "successes": 266,
+   "rate": 0.8866666666666667,
+   "wilson_lo": 0.8457997619361538,
+   "wilson_hi": 0.917755985532264,
+   "diff_points": 0.666666666666671,
+   "diff_lo": -5.666666666666664,
+   "diff_hi": 7.333333333333325,
+   "harmful": false
+  },
+  {
+   "name": "D2_0.05_f1",
+   "defect": "D2",
+   "level": 0.05,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rollouts": 300,
+   "successes": 0,
+   "rate": 0.0,
+   "wilson_lo": 0.0,
+   "wilson_hi": 0.012643429997735661,
+   "diff_points": -88.0,
+   "diff_lo": -94.0,
+   "diff_hi": -81.0,
+   "harmful": true
+  },
+  {
+   "name": "D2_0.2_f1",
+   "defect": "D2",
+   "level": 0.2,
+   "fraction": 1.0,
+   "seeds": [
+    0
+   ],
+   "seed_rates": [
+    0.0
+   ],
+   "rollouts": 100,
+   "successes": 0,
+   "rate": 0.0,
+   "wilson_lo": 0.0,
+   "wilson_hi": 0.03699480747600191,
+   "diff_points": -88.0,
+   "diff_lo": -93.66666666666667,
+   "diff_hi": -81.66666666666667,
+   "harmful": true
+  },
+  {
+   "name": "D3_0.01_f1",
+   "defect": "D3",
+   "level": 0.01,
+   "fraction": 1.0,
+   "seeds": [
+    0
+   ],
+   "seed_rates": [
+    0.8
+   ],
+   "rollouts": 100,
+   "successes": 80,
+   "rate": 0.8,
+   "wilson_lo": 0.7111690380734977,
+   "wilson_hi": 0.8666340774409013,
+   "diff_points": -7.9999999999999964,
+   "diff_lo": -16.333333333333332,
+   "diff_hi": 0.0,
+   "harmful": false
+  },
+  {
+   "name": "D3_0.05_f1",
+   "defect": "D3",
+   "level": 0.05,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.86,
+    0.87,
+    0.86
+   ],
+   "rollouts": 300,
+   "successes": 259,
+   "rate": 0.8633333333333333,
+   "wilson_lo": 0.8198437047874653,
+   "wilson_hi": 0.8976354027475134,
+   "diff_points": -1.6666666666666718,
+   "diff_lo": -8.333333333333325,
+   "diff_hi": 4.999999999999993,
+   "harmful": false
+  },
+  {
+   "name": "D3_0.1_f1",
+   "defect": "D3",
+   "level": 0.1,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.87,
+    0.86,
+    0.87
+   ],
+   "rollouts": 300,
+   "successes": 260,
+   "rate": 0.8666666666666667,
+   "wilson_lo": 0.8235273610289742,
+   "wilson_hi": 0.9005341236393531,
+   "diff_points": -1.3333333333333308,
+   "diff_lo": -7.666666666666666,
+   "diff_hi": 5.000000000000004,
+   "harmful": false
+  },
+  {
+   "name": "D3_0.2_f1",
+   "defect": "D3",
+   "level": 0.2,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.88,
+    0.8,
+    0.89
+   ],
+   "rollouts": 300,
+   "successes": 257,
+   "rate": 0.8566666666666667,
+   "wilson_lo": 0.8124985303950185,
+   "wilson_hi": 0.8918158228732633,
+   "diff_points": -2.3333333333333317,
+   "diff_lo": -10.000000000000009,
+   "diff_hi": 5.333333333333334,
+   "harmful": false
+  },
+  {
+   "name": "D3_0.4_f1",
+   "defect": "D3",
+   "level": 0.4,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.81,
+    0.78,
+    0.87
+   ],
+   "rollouts": 300,
+   "successes": 246,
+   "rate": 0.82,
+   "wilson_lo": 0.7725658602716683,
+   "wilson_hi": 0.8593423445297808,
+   "diff_points": -6.000000000000005,
+   "diff_lo": -14.333333333333332,
+   "diff_hi": 2.0000000000000018,
+   "harmful": false
+  },
+  {
+   "name": "D4_0.25_f1",
+   "defect": "D4",
+   "level": 0.25,
+   "fraction": 1.0,
+   "seeds": [
+    0
+   ],
+   "seed_rates": [
+    0.82
+   ],
+   "rollouts": 100,
+   "successes": 82,
+   "rate": 0.82,
+   "wilson_lo": 0.7333246397578691,
+   "wilson_hi": 0.8829986834574896,
+   "level_ms": 12.5,
+   "diff_points": -6.000000000000005,
+   "diff_lo": -14.333333333333332,
+   "diff_hi": 2.0000000000000018,
+   "harmful": false
+  },
+  {
+   "name": "D4_0.5_f1",
+   "defect": "D4",
+   "level": 0.5,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.82,
+    0.83,
+    0.84
+   ],
+   "rollouts": 300,
+   "successes": 249,
+   "rate": 0.83,
+   "wilson_lo": 0.7833848085580865,
+   "wilson_hi": 0.8682705276434078,
+   "level_ms": 25.0,
+   "diff_points": -5.000000000000004,
+   "diff_lo": -11.33333333333334,
+   "diff_hi": 1.6666666666666607,
+   "harmful": false
+  },
+  {
+   "name": "D4_1.5_f1",
+   "defect": "D4",
+   "level": 1.5,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.68,
+    0.57,
+    0.63
+   ],
+   "rollouts": 300,
+   "successes": 188,
+   "rate": 0.6266666666666667,
+   "wilson_lo": 0.5706540867432932,
+   "wilson_hi": 0.6794762443239473,
+   "level_ms": 75.0,
+   "diff_points": -25.33333333333333,
+   "diff_lo": -36.0,
+   "diff_hi": -15.000000000000002,
+   "harmful": true
+  },
+  {
+   "name": "D4_1_f1",
+   "defect": "D4",
+   "level": 1.0,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.65,
+    0.69,
+    0.68
+   ],
+   "rollouts": 300,
+   "successes": 202,
+   "rate": 0.6733333333333333,
+   "wilson_lo": 0.6183611701576165,
+   "wilson_hi": 0.7239224407765018,
+   "level_ms": 50.0,
+   "diff_points": -20.666666666666668,
+   "diff_lo": -29.666666666666664,
+   "diff_hi": -12.0,
+   "harmful": true
+  },
+  {
+   "name": "D4_2_f1",
+   "defect": "D4",
+   "level": 2.0,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.54,
+    0.42,
+    0.5
+   ],
+   "rollouts": 300,
+   "successes": 146,
+   "rate": 0.4866666666666667,
+   "wilson_lo": 0.43063348243848176,
+   "wilson_hi": 0.5430370090281246,
+   "level_ms": 100.0,
+   "diff_points": -39.33333333333333,
+   "diff_lo": -50.33333333333334,
+   "diff_hi": -28.000000000000004,
+   "harmful": true
+  },
+  {
+   "name": "control",
+   "defect": "control",
+   "level": 0.0,
+   "fraction": 1.0,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "seed_rates": [
+    0.84,
+    0.9,
+    0.9
+   ],
+   "rollouts": 300,
+   "successes": 264,
+   "rate": 0.88,
+   "wilson_lo": 0.8383413318338598,
+   "wilson_hi": 0.9120496613678611
+  }
+ ],
+ "warnings": []
+}

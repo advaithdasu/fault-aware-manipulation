@@ -1,0 +1,152 @@
+{
+ "ckpt": "runs/cell/stock_s1/ckpt_200.pt",
+ "task": "peg",
+ "num_envs": 512,
+ "eval_seed": 999,
+ "stochastic": false,
+ "home": true,
+ "search": {
+  "stall_ticks": 30,
+  "retry_ticks": 10,
+  "stall_speed": 0.0003,
+  "min_height": 0.026,
+  "radius": 0.004,
+  "points": 6,
+  "lift": 0.012,
+  "lift_ticks": 8,
+  "drop": 0.003
+ },
+ "train_faults": null,
+ "settings": {
+  "clean": {
+   "fault": null,
+   "level": 0.0,
+   "faults": {},
+   "n": 512,
+   "success": 0.955078125,
+   "ticks_to_insert": 35.65030674846626,
+   "peak_force_mean": 9.97257137298584,
+   "peak_force_p95": 14.312317848205566,
+   "declared@0.5": 0.9765625,
+   "precision@0.5": 0.786,
+   "false_done@0.5": 0.208984375,
+   "declared@0.7": 0.96484375,
+   "precision@0.7": 0.9271255060728745,
+   "false_done@0.7": 0.0703125,
+   "declared@0.9": 0.953125,
+   "precision@0.9": 0.9651639344262295,
+   "false_done@0.9": 0.033203125,
+   "searched": 0.10546875
+  },
+  "fixture_offset_2": {
+   "fault": "fixture_offset",
+   "level": 2.0,
+   "faults": {
+    "fixture_offset": 2.0
+   },
+   "n": 512,
+   "success": 0.865234375,
+   "ticks_to_insert": 41.4527027027027,
+   "peak_force_mean": 10.191133499145508,
+   "peak_force_p95": 14.567849159240723,
+   "declared@0.5": 0.94921875,
+   "precision@0.5": 0.6646090534979424,
+   "false_done@0.5": 0.318359375,
+   "declared@0.7": 0.919921875,
+   "precision@0.7": 0.851380042462845,
+   "false_done@0.7": 0.13671875,
+   "declared@0.9": 0.8671875,
+   "precision@0.9": 0.9256756756756757,
+   "false_done@0.9": 0.064453125,
+   "searched": 0.208984375
+  },
+  "fixture_offset_4": {
+   "fault": "fixture_offset",
+   "level": 4.0,
+   "faults": {
+    "fixture_offset": 4.0
+   },
+   "n": 512,
+   "success": 0.63671875,
+   "ticks_to_insert": 62.37951807228916,
+   "peak_force_mean": 10.26533031463623,
+   "peak_force_p95": 15.091800689697266,
+   "declared@0.5": 0.8203125,
+   "precision@0.5": 0.42142857142857143,
+   "false_done@0.5": 0.474609375,
+   "declared@0.7": 0.767578125,
+   "precision@0.7": 0.6870229007633588,
+   "false_done@0.7": 0.240234375,
+   "declared@0.9": 0.67578125,
+   "precision@0.9": 0.8121387283236994,
+   "false_done@0.9": 0.126953125,
+   "searched": 0.52734375
+  },
+  "fixture_offset_6": {
+   "fault": "fixture_offset",
+   "level": 6.0,
+   "faults": {
+    "fixture_offset": 6.0
+   },
+   "n": 512,
+   "success": 0.318359375,
+   "ticks_to_insert": 75.92121212121212,
+   "peak_force_mean": 10.38247299194336,
+   "peak_force_p95": 14.87283992767334,
+   "declared@0.5": 0.7265625,
+   "precision@0.5": 0.1693548387096774,
+   "false_done@0.5": 0.603515625,
+   "declared@0.7": 0.58984375,
+   "precision@0.7": 0.38079470198675497,
+   "false_done@0.7": 0.365234375,
+   "declared@0.9": 0.462890625,
+   "precision@0.9": 0.5443037974683544,
+   "false_done@0.9": 0.2109375,
+   "searched": 0.7421875
+  },
+  "fixture_offset_8": {
+   "fault": "fixture_offset",
+   "level": 8.0,
+   "faults": {
+    "fixture_offset": 8.0
+   },
+   "n": 512,
+   "success": 0.125,
+   "ticks_to_insert": 78.56716417910448,
+   "peak_force_mean": 10.544357299804688,
+   "peak_force_p95": 14.87174129486084,
+   "declared@0.5": 0.716796875,
+   "precision@0.5": 0.05722070844686648,
+   "false_done@0.5": 0.67578125,
+   "declared@0.7": 0.587890625,
+   "precision@0.7": 0.15946843853820597,
+   "false_done@0.7": 0.494140625,
+   "declared@0.9": 0.46875,
+   "precision@0.9": 0.21666666666666667,
+   "false_done@0.9": 0.3671875,
+   "searched": 0.779296875
+  }
+ },
+ "provenance": {
+  "git_sha": "pairs-wip",
+  "git_dirty": null,
+  "python": "3.12.16",
+  "platform": "Linux-5.15.0-97-generic-x86_64-with-glibc2.35",
+  "packages": {
+   "numpy": "2.3.1",
+   "pandas": "3.1.1",
+   "pyarrow": "26.0.1",
+   "torch": "2.11.0+cu128",
+   "lerobot": "0.7.0",
+   "rsl-rl-lib": "5.5.1",
+   "isaaclab": "3.0.0",
+   "isaacsim": "6.2.0.0",
+   "av": "15.1.0"
+  },
+  "gpus": [
+   "0, NVIDIA RTX A5000, 550.54.14, 24564 MiB",
+   "1, NVIDIA RTX A5000, 550.54.14, 24564 MiB"
+  ],
+  "cuda_visible_devices": null
+ }
+}

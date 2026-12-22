@@ -1,0 +1,8 @@
+# Fine-tune a stock policy on misplaced fixtures. 8 mm is never trained on.
+# Run with --init runs/cell/stock_s<seed>/ckpt_200.pt
+base: train.yaml
+iterations: 100
+faults:
+  clean_frac: 0.3
+  ranges:
+    fixture_offset: [0.0, 6.0]

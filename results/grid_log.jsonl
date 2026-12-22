@@ -1,0 +1,8 @@
+{"step": "inject", "out": "data/injected/t1/control/ground_truth_defects.json", "gpu": "0", "seconds": 119.1, "rc": 0, "at": "2026-11-30T18:00:58"}
+{"step": "scan", "out": "results/scan/t1/control.json", "gpu": "0", "seconds": 6.2, "rc": 0, "at": "2026-11-30T18:01:04"}
+{"step": "train", "out": "runs/t1/control_s0/policy.pt", "gpu": "0", "seconds": 304.8, "rc": 0, "at": "2026-11-30T18:06:09"}
+{"step": "eval", "out": "results/eval/t1/control_s0.json", "gpu": "0", "seconds": 51.0, "rc": 0, "at": "2026-11-30T18:07:00"}
+{"step": "train", "out": "runs/t1/control_s1/policy.pt", "gpu": "0", "seconds": 310.5, "rc": 0, "at": "2026-11-30T18:12:10"}
+{"step": "eval", "out": "results/eval/t1/control_s1.json", "gpu": "0", "seconds": 52.4, "rc": 0, "at": "2026-11-30T18:13:02"}
+{"step": "train", "out": "runs/t1/control_s2/policy.pt", "gpu": "0", "seconds": 307.8, "rc": 0, "at": "2026-11-30T18:18:10"}
+{"step": "eval", "out": "results/eval/t1/control_s2.json", "gpu": "0", "seconds": 68.2, "rc": 0, "at": "2026-11-30T18:19:18"}

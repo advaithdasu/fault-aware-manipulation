@@ -1,0 +1,11 @@
+# Peck search (study/cell/search.py), fixed from dev layouts (seed 999) before any eval results.
+# Distances in m; ticks are policy ticks (15 Hz).
+stall_ticks: 30
+retry_ticks: 10
+stall_speed: 0.0003
+min_height: 0.026
+radius: 0.005
+points: 6
+lift: 0.012
+lift_ticks: 8
+drop: 0.003

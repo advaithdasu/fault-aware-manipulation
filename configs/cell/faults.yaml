@@ -1,0 +1,12 @@
+# Cell faults for evaluation. One fault per setting, applied to every env. Each setting is one
+# episode on the same 1024 layouts (seed 777); training uses seeds from 4000.
+# Levels set from a pilot sweep of stock seed 1 at iteration 100 (results/cell/pilot/),
+# so each curve runs from no measurable effect to clearly broken.
+eval_seed: 777
+levels:
+  act_lag: [1, 2, 4, 8]                  # controller acts on the command from k ticks ago (1 tick = 67 ms)
+  act_drop: [0.25, 0.5, 0.75, 0.9]       # share of ticks whose command is lost; the controller holds the last one
+  ft_offset: [1, 2, 3, 5]                # N, F/T sensor not re-tared: a constant offset in a random direction
+  ft_stale: [0.25, 0.5, 0.75, 0.9]       # share of ticks the F/T reading repeats its last value (stalls of ~5 ticks)
+  pose_lag: [1, 2, 4, 8]                 # end-effector pose and velocity are k ticks old; force is current
+  fixture_offset: [2, 4, 6, 8]           # mm, socket is not where the cell thinks it is (horizontal, random direction)

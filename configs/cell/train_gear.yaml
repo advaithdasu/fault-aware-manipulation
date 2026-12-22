@@ -1,0 +1,3 @@
+# FORGE gear meshing, same recipe as the peg.
+base: train.yaml
+task: gear

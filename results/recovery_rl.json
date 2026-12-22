@@ -1,0 +1,1043 @@
+{
+ "clean_bc_rate": 0.88,
+ "clean_bc_runs": [
+  "control_s0",
+  "control_s1",
+  "control_s2"
+ ],
+ "rows": [
+  {
+   "base": "D1_1_f1_s0",
+   "defect": "D1",
+   "level": 1.0,
+   "fraction": 1.0,
+   "base_rate": 0.69,
+   "curve": [
+    {
+     "updates": 25,
+     "env_steps": 1638400,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.69,
+      0.69
+     ],
+     "rate": 0.69,
+     "wilson_lo": 0.622826945087378,
+     "wilson_hi": 0.75001157266366,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 50,
+     "env_steps": 3276800,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.67,
+      0.64
+     ],
+     "rate": 0.655,
+     "wilson_lo": 0.5867546071792236,
+     "wilson_hi": 0.7174031309860971,
+     "gain_points": -3.499999999999992,
+     "gain_lo": -12.0,
+     "gain_hi": 4.999999999999993
+    },
+    {
+     "updates": 75,
+     "env_steps": 4915200,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.68,
+      0.67
+     ],
+     "rate": 0.675,
+     "wilson_lo": 0.6073185684304498,
+     "wilson_hi": 0.736085329498138,
+     "gain_points": -1.4999999999999902,
+     "gain_lo": -10.512500000000005,
+     "gain_hi": 7.9999999999999964
+    },
+    {
+     "updates": 100,
+     "env_steps": 6553600,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.74,
+      0.63
+     ],
+     "rate": 0.685,
+     "wilson_lo": 0.617649158589664,
+     "wilson_hi": 0.7453778192205573,
+     "gain_points": -0.49999999999998934,
+     "gain_lo": -13.0,
+     "gain_hi": 12.0
+    },
+    {
+     "updates": 125,
+     "env_steps": 8192000,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.7,
+      0.66
+     ],
+     "rate": 0.68,
+     "wilson_lo": 0.612479733946457,
+     "wilson_hi": 0.7407357039229475,
+     "gain_points": -0.9999999999999898,
+     "gain_lo": -10.000000000000009,
+     "gain_hi": 7.9999999999999964
+    },
+    {
+     "updates": 150,
+     "env_steps": 9830400,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.74,
+      0.66
+     ],
+     "rate": 0.7,
+     "wilson_lo": 0.6332080400667355,
+     "wilson_hi": 0.759253557565936,
+     "gain_points": 1.0000000000000009,
+     "gain_lo": -9.999999999999998,
+     "gain_hi": 12.0
+    },
+    {
+     "updates": 175,
+     "env_steps": 11468800,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.73,
+      0.68
+     ],
+     "rate": 0.705,
+     "wilson_lo": 0.6384115802925058,
+     "wilson_hi": 0.7638615572809827,
+     "gain_points": 1.5000000000000013,
+     "gain_lo": -8.000000000000007,
+     "gain_hi": 12.0
+    },
+    {
+     "updates": 200,
+     "env_steps": 13107200,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.79,
+      0.69
+     ],
+     "rate": 0.74,
+     "wilson_lo": 0.6750912860870691,
+     "wilson_hi": 0.795862631072137,
+     "gain_points": 5.000000000000004,
+     "gain_lo": -6.000000000000005,
+     "gain_hi": 17.000000000000004
+    },
+    {
+     "updates": 225,
+     "env_steps": 14745600,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.79,
+      0.71
+     ],
+     "rate": 0.75,
+     "wilson_lo": 0.6856577652038048,
+     "wilson_hi": 0.8049192318370347,
+     "gain_points": 6.000000000000005,
+     "gain_lo": -4.999999999999993,
+     "gain_hi": 16.000000000000004
+    }
+   ],
+   "steps_to_clean_bc": null
+  },
+  {
+   "base": "D1_4_f1_s0",
+   "defect": "D1",
+   "level": 4.0,
+   "fraction": 1.0,
+   "base_rate": 0.0,
+   "curve": [
+    {
+     "updates": 25,
+     "env_steps": 1638400,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 50,
+     "env_steps": 3276800,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 75,
+     "env_steps": 4915200,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 100,
+     "env_steps": 6553600,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 125,
+     "env_steps": 8192000,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 150,
+     "env_steps": 9830400,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 175,
+     "env_steps": 11468800,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 200,
+     "env_steps": 13107200,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 225,
+     "env_steps": 14745600,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    }
+   ],
+   "steps_to_clean_bc": null
+  },
+  {
+   "base": "D2_0.01_f1_s0",
+   "defect": "D2",
+   "level": 0.01,
+   "fraction": 1.0,
+   "base_rate": 0.61,
+   "curve": [
+    {
+     "updates": 25,
+     "env_steps": 1638400,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.61,
+      0.61
+     ],
+     "rate": 0.61,
+     "wilson_lo": 0.5409361758928832,
+     "wilson_hi": 0.6749177028050861,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 50,
+     "env_steps": 3276800,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.6,
+      0.66
+     ],
+     "rate": 0.63,
+     "wilson_lo": 0.5612250134987606,
+     "wilson_hi": 0.6938750249624759,
+     "gain_points": 2.0000000000000018,
+     "gain_lo": -7.000000000000006,
+     "gain_hi": 12.0
+    },
+    {
+     "updates": 75,
+     "env_steps": 4915200,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.53,
+      0.62
+     ],
+     "rate": 0.575,
+     "wilson_lo": 0.5057080512046821,
+     "wilson_hi": 0.6414650479075696,
+     "gain_points": -3.500000000000003,
+     "gain_lo": -15.512499999999987,
+     "gain_hi": 8.000000000000007
+    },
+    {
+     "updates": 100,
+     "env_steps": 6553600,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.58,
+      0.58
+     ],
+     "rate": 0.58,
+     "wilson_lo": 0.5107194625547862,
+     "wilson_hi": 0.6462651764982825,
+     "gain_points": -3.0000000000000027,
+     "gain_lo": -13.99999999999999,
+     "gain_hi": 6.999999999999995
+    },
+    {
+     "updates": 125,
+     "env_steps": 8192000,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.65,
+      0.66
+     ],
+     "rate": 0.655,
+     "wilson_lo": 0.5867546071792236,
+     "wilson_hi": 0.7174031309860971,
+     "gain_points": 4.5000000000000036,
+     "gain_lo": -5.499999999999994,
+     "gain_hi": 14.500000000000002
+    },
+    {
+     "updates": 150,
+     "env_steps": 9830400,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.67,
+      0.55
+     ],
+     "rate": 0.61,
+     "wilson_lo": 0.5409361758928832,
+     "wilson_hi": 0.6749177028050861,
+     "gain_points": 0.0,
+     "gain_lo": -12.999999999999995,
+     "gain_hi": 13.0
+    },
+    {
+     "updates": 175,
+     "env_steps": 11468800,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.69,
+      0.52
+     ],
+     "rate": 0.605,
+     "wilson_lo": 0.5358822087449843,
+     "wilson_hi": 0.6701601300121683,
+     "gain_points": -0.5000000000000004,
+     "gain_lo": -17.000000000000004,
+     "gain_hi": 15.000000000000002
+    },
+    {
+     "updates": 200,
+     "env_steps": 13107200,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.61,
+      0.54
+     ],
+     "rate": 0.575,
+     "wilson_lo": 0.5057080512046821,
+     "wilson_hi": 0.6414650479075696,
+     "gain_points": -3.500000000000003,
+     "gain_lo": -15.500000000000004,
+     "gain_hi": 7.9999999999999964
+    },
+    {
+     "updates": 225,
+     "env_steps": 14745600,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.69,
+      0.61
+     ],
+     "rate": 0.65,
+     "wilson_lo": 0.5816333576186576,
+     "wilson_hi": 0.712712840605846,
+     "gain_points": 4.0000000000000036,
+     "gain_lo": -7.9999999999999964,
+     "gain_hi": 15.000000000000002
+    }
+   ],
+   "steps_to_clean_bc": null
+  },
+  {
+   "base": "D2_0.05_f1_s0",
+   "defect": "D2",
+   "level": 0.05,
+   "fraction": 1.0,
+   "base_rate": 0.0,
+   "curve": [
+    {
+     "updates": 25,
+     "env_steps": 1638400,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 50,
+     "env_steps": 3276800,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 75,
+     "env_steps": 4915200,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 100,
+     "env_steps": 6553600,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 125,
+     "env_steps": 8192000,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 150,
+     "env_steps": 9830400,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 175,
+     "env_steps": 11468800,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 200,
+     "env_steps": 13107200,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 225,
+     "env_steps": 14745600,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.0,
+      0.0
+     ],
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.018846005918320894,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    }
+   ],
+   "steps_to_clean_bc": null
+  },
+  {
+   "base": "D4_1_f1_s0",
+   "defect": "D4",
+   "level": 1.0,
+   "fraction": 1.0,
+   "base_rate": 0.65,
+   "curve": [
+    {
+     "updates": 25,
+     "env_steps": 1638400,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.65,
+      0.65
+     ],
+     "rate": 0.65,
+     "wilson_lo": 0.5816333576186576,
+     "wilson_hi": 0.712712840605846,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 50,
+     "env_steps": 3276800,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.64,
+      0.67
+     ],
+     "rate": 0.655,
+     "wilson_lo": 0.5867546071792236,
+     "wilson_hi": 0.7174031309860971,
+     "gain_points": 0.5000000000000004,
+     "gain_lo": -6.999999999999995,
+     "gain_hi": 8.999999999999996
+    },
+    {
+     "updates": 75,
+     "env_steps": 4915200,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.69,
+      0.71
+     ],
+     "rate": 0.7,
+     "wilson_lo": 0.6332080400667355,
+     "wilson_hi": 0.759253557565936,
+     "gain_points": 4.999999999999993,
+     "gain_lo": -3.0000000000000027,
+     "gain_hi": 13.5
+    },
+    {
+     "updates": 100,
+     "env_steps": 6553600,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.66,
+      0.69
+     ],
+     "rate": 0.675,
+     "wilson_lo": 0.6073185684304498,
+     "wilson_hi": 0.736085329498138,
+     "gain_points": 2.500000000000002,
+     "gain_lo": -6.000000000000005,
+     "gain_hi": 10.999999999999998
+    },
+    {
+     "updates": 125,
+     "env_steps": 8192000,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.67,
+      0.68
+     ],
+     "rate": 0.675,
+     "wilson_lo": 0.6073185684304498,
+     "wilson_hi": 0.736085329498138,
+     "gain_points": 2.500000000000002,
+     "gain_lo": -6.000000000000005,
+     "gain_hi": 10.999999999999998
+    },
+    {
+     "updates": 150,
+     "env_steps": 9830400,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.64,
+      0.61
+     ],
+     "rate": 0.625,
+     "wilson_lo": 0.5561417515728713,
+     "wilson_hi": 0.6891467469475485,
+     "gain_points": -2.500000000000002,
+     "gain_lo": -10.999999999999998,
+     "gain_hi": 5.999999999999995
+    },
+    {
+     "updates": 175,
+     "env_steps": 11468800,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.58,
+      0.61
+     ],
+     "rate": 0.595,
+     "wilson_lo": 0.5257958199999483,
+     "wilson_hi": 0.6606234388755706,
+     "gain_points": -5.500000000000005,
+     "gain_lo": -14.500000000000002,
+     "gain_hi": 3.0000000000000027
+    },
+    {
+     "updates": 200,
+     "env_steps": 13107200,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.57,
+      0.6
+     ],
+     "rate": 0.585,
+     "wilson_lo": 0.5157378707263818,
+     "wilson_hi": 0.6510583082675037,
+     "gain_points": -6.500000000000005,
+     "gain_lo": -16.000000000000004,
+     "gain_hi": 2.9999999999999916
+    },
+    {
+     "updates": 225,
+     "env_steps": 14745600,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.63,
+      0.61
+     ],
+     "rate": 0.62,
+     "wilson_lo": 0.5510658951919951,
+     "wilson_hi": 0.6844110633876079,
+     "gain_points": -3.0000000000000027,
+     "gain_lo": -11.5,
+     "gain_hi": 5.000000000000004
+    }
+   ],
+   "steps_to_clean_bc": null
+  },
+  {
+   "base": "control_s0",
+   "defect": "control",
+   "level": 0.0,
+   "fraction": 1.0,
+   "base_rate": 0.84,
+   "curve": [
+    {
+     "updates": 25,
+     "env_steps": 1638400,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.84,
+      0.84
+     ],
+     "rate": 0.84,
+     "wilson_lo": 0.7828581380609876,
+     "wilson_hi": 0.8843265779145542,
+     "gain_points": 0.0,
+     "gain_lo": 0.0,
+     "gain_hi": 0.0
+    },
+    {
+     "updates": 50,
+     "env_steps": 3276800,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.84,
+      0.84
+     ],
+     "rate": 0.84,
+     "wilson_lo": 0.7828581380609876,
+     "wilson_hi": 0.8843265779145542,
+     "gain_points": 0.0,
+     "gain_lo": -3.500000000000003,
+     "gain_hi": 3.499999999999992
+    },
+    {
+     "updates": 75,
+     "env_steps": 4915200,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.84,
+      0.84
+     ],
+     "rate": 0.84,
+     "wilson_lo": 0.7828581380609876,
+     "wilson_hi": 0.8843265779145542,
+     "gain_points": 0.0,
+     "gain_lo": -5.012499999999999,
+     "gain_hi": 5.000000000000004
+    },
+    {
+     "updates": 100,
+     "env_steps": 6553600,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.8,
+      0.82
+     ],
+     "rate": 0.81,
+     "wilson_lo": 0.7499864142552062,
+     "wilson_hi": 0.8583290620754351,
+     "gain_points": -2.9999999999999916,
+     "gain_lo": -9.499999999999996,
+     "gain_hi": 3.0000000000000027
+    },
+    {
+     "updates": 125,
+     "env_steps": 8192000,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.72,
+      0.74
+     ],
+     "rate": 0.73,
+     "wilson_lo": 0.664564384587978,
+     "wilson_hi": 0.7867664526895944,
+     "gain_points": -10.999999999999998,
+     "gain_lo": -18.500000000000007,
+     "gain_hi": -3.9999999999999925
+    },
+    {
+     "updates": 150,
+     "env_steps": 9830400,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.72,
+      0.69
+     ],
+     "rate": 0.705,
+     "wilson_lo": 0.6384115802925058,
+     "wilson_hi": 0.7638615572809827,
+     "gain_points": -13.5,
+     "gain_lo": -21.000000000000007,
+     "gain_hi": -5.999999999999995
+    },
+    {
+     "updates": 175,
+     "env_steps": 11468800,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.68,
+      0.69
+     ],
+     "rate": 0.685,
+     "wilson_lo": 0.617649158589664,
+     "wilson_hi": 0.7453778192205573,
+     "gain_points": -15.499999999999991,
+     "gain_lo": -23.00000000000001,
+     "gain_hi": -7.9999999999999964
+    },
+    {
+     "updates": 200,
+     "env_steps": 13107200,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.65,
+      0.71
+     ],
+     "rate": 0.68,
+     "wilson_lo": 0.612479733946457,
+     "wilson_hi": 0.7407357039229475,
+     "gain_points": -15.999999999999993,
+     "gain_lo": -25.5,
+     "gain_hi": -7.000000000000006
+    },
+    {
+     "updates": 225,
+     "env_steps": 14745600,
+     "seeds": [
+      0,
+      1
+     ],
+     "seed_rates": [
+      0.59,
+      0.61
+     ],
+     "rate": 0.6,
+     "wilson_lo": 0.5308354385001253,
+     "wilson_hi": 0.6653953603162106,
+     "gain_points": -24.0,
+     "gain_lo": -32.99999999999999,
+     "gain_hi": -15.000000000000002
+    }
+   ],
+   "steps_to_clean_bc": null
+  }
+ ],
+ "warnings": []
+}

@@ -1,0 +1,160 @@
+{
+ "ckpt": "runs/cell/fixture_s1/ckpt_100.pt",
+ "task": "peg",
+ "num_envs": 1024,
+ "eval_seed": 777,
+ "stochastic": false,
+ "home": true,
+ "search": {
+  "stall_ticks": 30,
+  "retry_ticks": 10,
+  "stall_speed": 0.0003,
+  "min_height": 0.026,
+  "radius": 0.005,
+  "points": 6,
+  "lift": 0.012,
+  "lift_ticks": 8,
+  "drop": 0.003
+ },
+ "train_faults": {
+  "clean_frac": 0.3,
+  "ranges": {
+   "fixture_offset": [
+    0.0,
+    6.0
+   ]
+  }
+ },
+ "settings": {
+  "clean": {
+   "fault": null,
+   "level": 0.0,
+   "faults": {},
+   "n": 1024,
+   "success": 0.9365234375,
+   "ticks_to_insert": 36.827083333333334,
+   "peak_force_mean": 10.574350357055664,
+   "peak_force_p95": 15.49830150604248,
+   "declared@0.5": 0.982421875,
+   "precision@0.5": 0.6123260437375746,
+   "false_done@0.5": 0.380859375,
+   "declared@0.7": 0.9619140625,
+   "precision@0.7": 0.8365482233502538,
+   "false_done@0.7": 0.1572265625,
+   "declared@0.9": 0.9404296875,
+   "precision@0.9": 0.9553478712357217,
+   "false_done@0.9": 0.0419921875,
+   "searched": 0.12109375
+  },
+  "fixture_offset_2": {
+   "fault": "fixture_offset",
+   "level": 2.0,
+   "faults": {
+    "fixture_offset": 2.0
+   },
+   "n": 1024,
+   "success": 0.9052734375,
+   "ticks_to_insert": 39.629989212513486,
+   "peak_force_mean": 10.777071952819824,
+   "peak_force_p95": 15.601142883300781,
+   "declared@0.5": 0.9775390625,
+   "precision@0.5": 0.5604395604395604,
+   "false_done@0.5": 0.4296875,
+   "declared@0.7": 0.9541015625,
+   "precision@0.7": 0.8229273285568065,
+   "false_done@0.7": 0.1689453125,
+   "declared@0.9": 0.9072265625,
+   "precision@0.9": 0.9601722282023681,
+   "false_done@0.9": 0.0361328125,
+   "searched": 0.1826171875
+  },
+  "fixture_offset_4": {
+   "fault": "fixture_offset",
+   "level": 4.0,
+   "faults": {
+    "fixture_offset": 4.0
+   },
+   "n": 1024,
+   "success": 0.705078125,
+   "ticks_to_insert": 51.380886426592795,
+   "peak_force_mean": 11.00752067565918,
+   "peak_force_p95": 15.668432235717773,
+   "declared@0.5": 0.953125,
+   "precision@0.5": 0.3555327868852459,
+   "false_done@0.5": 0.6142578125,
+   "declared@0.7": 0.884765625,
+   "precision@0.7": 0.6269315673289183,
+   "false_done@0.7": 0.330078125,
+   "declared@0.9": 0.7529296875,
+   "precision@0.9": 0.8690012970168612,
+   "false_done@0.9": 0.0986328125,
+   "searched": 0.4091796875
+  },
+  "fixture_offset_6": {
+   "fault": "fixture_offset",
+   "level": 6.0,
+   "faults": {
+    "fixture_offset": 6.0
+   },
+   "n": 1024,
+   "success": 0.4482421875,
+   "ticks_to_insert": 65.32461873638344,
+   "peak_force_mean": 11.289348602294922,
+   "peak_force_p95": 15.726822853088379,
+   "declared@0.5": 0.9267578125,
+   "precision@0.5": 0.15700737618545837,
+   "false_done@0.5": 0.78125,
+   "declared@0.7": 0.7958984375,
+   "precision@0.7": 0.37668711656441717,
+   "false_done@0.7": 0.49609375,
+   "declared@0.9": 0.5458984375,
+   "precision@0.9": 0.7084078711985689,
+   "false_done@0.9": 0.1591796875,
+   "searched": 0.65234375
+  },
+  "fixture_offset_8": {
+   "fault": "fixture_offset",
+   "level": 8.0,
+   "faults": {
+    "fixture_offset": 8.0
+   },
+   "n": 1024,
+   "success": 0.203125,
+   "ticks_to_insert": 77.28846153846153,
+   "peak_force_mean": 11.242692947387695,
+   "peak_force_p95": 16.084684371948242,
+   "declared@0.5": 0.912109375,
+   "precision@0.5": 0.06316916488222699,
+   "false_done@0.5": 0.8544921875,
+   "declared@0.7": 0.771484375,
+   "precision@0.7": 0.15949367088607594,
+   "false_done@0.7": 0.6484375,
+   "declared@0.9": 0.43359375,
+   "precision@0.9": 0.36486486486486486,
+   "false_done@0.9": 0.275390625,
+   "searched": 0.7763671875
+  }
+ },
+ "provenance": {
+  "git_sha": "pairs-wip",
+  "git_dirty": null,
+  "python": "3.12.16",
+  "platform": "Linux-5.15.0-97-generic-x86_64-with-glibc2.35",
+  "packages": {
+   "numpy": "2.3.1",
+   "pandas": "3.1.1",
+   "pyarrow": "26.0.1",
+   "torch": "2.11.0+cu128",
+   "lerobot": "0.7.0",
+   "rsl-rl-lib": "5.5.1",
+   "isaaclab": "3.0.0",
+   "isaacsim": "6.2.0.0",
+   "av": "15.1.0"
+  },
+  "gpus": [
+   "0, NVIDIA RTX A5000, 550.54.14, 24564 MiB",
+   "1, NVIDIA RTX A5000, 550.54.14, 24564 MiB"
+  ],
+  "cuda_visible_devices": null
+ }
+}

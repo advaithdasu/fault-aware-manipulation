@@ -1,0 +1,215 @@
+{
+ "ckpt": "runs/cell/connector_aware_s0/ckpt_200.pt",
+ "task": "connector",
+ "num_envs": 1024,
+ "eval_seed": 777,
+ "stochastic": false,
+ "home": true,
+ "episode_s": 21.2,
+ "search": null,
+ "pull": {
+  "threshold": 0.9,
+  "ticks": 15,
+  "lift": 0.02,
+  "max_rise": 0.003,
+  "cooldown": 10,
+  "tries": 3,
+  "last_start": 299
+ },
+ "train_faults": {
+  "clean_frac": 0.3,
+  "ranges": {
+   "act_lag": [
+    0,
+    4
+   ],
+   "act_drop": [
+    0.0,
+    0.75
+   ],
+   "ft_offset": [
+    0.0,
+    3.0
+   ],
+   "ft_stale": [
+    0.0,
+    0.75
+   ],
+   "pose_lag": [
+    0,
+    4
+   ],
+   "fixture_offset": [
+    0.0,
+    6.0
+   ]
+  }
+ },
+ "settings": {
+  "clean": {
+   "fault": null,
+   "level": 0.0,
+   "faults": {},
+   "n": 1024,
+   "success": 0.7822265625,
+   "ticks_to_insert": 58.752016129032256,
+   "peak_force_mean": 12.569381713867188,
+   "peak_force_p95": 16.637876510620117,
+   "declared@0.5": 0.990234375,
+   "precision@0.5": 0.7998027613412229,
+   "false_done@0.5": 0.1982421875,
+   "unlatched_done@0.5": 0.1953125,
+   "declared@0.7": 0.990234375,
+   "precision@0.7": 0.8678500986193294,
+   "false_done@0.7": 0.130859375,
+   "unlatched_done@0.7": 0.1298828125,
+   "declared@0.9": 0.9873046875,
+   "precision@0.9": 0.09297725024727992,
+   "false_done@0.9": 0.8955078125,
+   "unlatched_done@0.9": 0.0830078125,
+   "latched": 0.96875,
+   "pull_passed": 0.96875,
+   "pull_escape": 0.04296875,
+   "pulls_mean": 1.0498046875,
+   "seconds_to_pass": 7.030846774193549
+  },
+  "act_lag_2": {
+   "fault": "act_lag",
+   "level": 2.0,
+   "faults": {
+    "act_lag": 2.0
+   },
+   "n": 1024,
+   "success": 0.7236328125,
+   "ticks_to_insert": 75.97348886532343,
+   "peak_force_mean": 12.962507247924805,
+   "peak_force_p95": 17.192474365234375,
+   "declared@0.5": 0.986328125,
+   "precision@0.5": 0.7138613861386138,
+   "false_done@0.5": 0.2822265625,
+   "unlatched_done@0.5": 0.271484375,
+   "declared@0.7": 0.9833984375,
+   "precision@0.7": 0.817279046673287,
+   "false_done@0.7": 0.1796875,
+   "unlatched_done@0.7": 0.171875,
+   "declared@0.9": 0.982421875,
+   "precision@0.9": 0.8956262425447317,
+   "false_done@0.9": 0.1025390625,
+   "unlatched_done@0.9": 0.1005859375,
+   "latched": 0.9248046875,
+   "pull_passed": 0.9306640625,
+   "pull_escape": 0.0244140625,
+   "pulls_mean": 1.0712890625,
+   "seconds_to_pass": 8.353270374256732
+  },
+  "act_lag_4": {
+   "fault": "act_lag",
+   "level": 4.0,
+   "faults": {
+    "act_lag": 4.0
+   },
+   "n": 1024,
+   "success": 0.5546875,
+   "ticks_to_insert": 110.11040609137056,
+   "peak_force_mean": 13.656500816345215,
+   "peak_force_p95": 18.26149559020996,
+   "declared@0.5": 0.9130859375,
+   "precision@0.5": 0.574331550802139,
+   "false_done@0.5": 0.388671875,
+   "unlatched_done@0.5": 0.3828125,
+   "declared@0.7": 0.8837890625,
+   "precision@0.7": 0.7171270718232045,
+   "false_done@0.7": 0.25,
+   "unlatched_done@0.7": 0.2451171875,
+   "declared@0.9": 0.8623046875,
+   "precision@0.9": 0.8154020385050963,
+   "false_done@0.9": 0.1591796875,
+   "unlatched_done@0.9": 0.1533203125,
+   "latched": 0.7705078125,
+   "pull_passed": 0.7607421875,
+   "pull_escape": 0.0283203125,
+   "pulls_mean": 0.9365234375,
+   "seconds_to_pass": 10.453829696191699
+  },
+  "ft_offset_3": {
+   "fault": "ft_offset",
+   "level": 3.0,
+   "faults": {
+    "ft_offset": 3.0
+   },
+   "n": 1024,
+   "success": 0.4267578125,
+   "ticks_to_insert": 79.7129411764706,
+   "peak_force_mean": 12.430899620056152,
+   "peak_force_p95": 17.023250579833984,
+   "declared@0.5": 0.9130859375,
+   "precision@0.5": 0.6737967914438503,
+   "false_done@0.5": 0.2978515625,
+   "unlatched_done@0.5": 0.294921875,
+   "declared@0.7": 0.9013671875,
+   "precision@0.7": 0.7778981581798483,
+   "false_done@0.7": 0.2001953125,
+   "unlatched_done@0.7": 0.197265625,
+   "declared@0.9": 0.8876953125,
+   "precision@0.9": 0.1254125412541254,
+   "false_done@0.9": 0.7763671875,
+   "unlatched_done@0.9": 0.142578125,
+   "latched": 0.833984375,
+   "pull_passed": 0.8232421875,
+   "pull_escape": 0.0576171875,
+   "pulls_mean": 0.9609375,
+   "seconds_to_pass": 8.402056148675365
+  },
+  "pose_lag_4": {
+   "fault": "pose_lag",
+   "level": 4.0,
+   "faults": {
+    "pose_lag": 4.0
+   },
+   "n": 1024,
+   "success": 0.720703125,
+   "ticks_to_insert": 80.74767321613237,
+   "peak_force_mean": 12.448624610900879,
+   "peak_force_p95": 16.533910751342773,
+   "declared@0.5": 0.986328125,
+   "precision@0.5": 0.803960396039604,
+   "false_done@0.5": 0.193359375,
+   "unlatched_done@0.5": 0.1865234375,
+   "declared@0.7": 0.9853515625,
+   "precision@0.7": 0.8701684836471755,
+   "false_done@0.7": 0.1279296875,
+   "unlatched_done@0.7": 0.125,
+   "declared@0.9": 0.978515625,
+   "precision@0.9": 0.11676646706586827,
+   "false_done@0.9": 0.8642578125,
+   "unlatched_done@0.9": 0.0859375,
+   "latched": 0.9443359375,
+   "pull_passed": 0.94921875,
+   "pull_escape": 0.0322265625,
+   "pulls_mean": 1.048828125,
+   "seconds_to_pass": 8.893004115226338
+  }
+ },
+ "provenance": {
+  "git_sha": "74d49d0",
+  "git_dirty": null,
+  "python": "3.12.16",
+  "platform": "Linux-5.15.0-97-generic-x86_64-with-glibc2.35",
+  "packages": {
+   "numpy": "2.3.1",
+   "pandas": "3.1.1",
+   "pyarrow": "26.0.1",
+   "torch": "2.11.0+cu128",
+   "lerobot": "0.7.0",
+   "rsl-rl-lib": "5.5.1",
+   "isaaclab": "3.0.0",
+   "isaacsim": "6.2.0.0",
+   "av": "15.1.0"
+  },
+  "gpus": [
+   "0, NVIDIA RTX A5000, 550.54.14, 24564 MiB",
+   "1, NVIDIA RTX A5000, 550.54.14, 24564 MiB"
+  ],
+  "cuda_visible_devices": null
+ }
+}
